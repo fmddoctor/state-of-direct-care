@@ -18,7 +18,7 @@ Pages on the website that go with this dataset:
 - How to cite: https://www.findmydirectdoctor.com/direct-care-statistics/cite
 - Changelog: https://www.findmydirectdoctor.com/direct-care-statistics/changelog
 
-The data downloads page on the website is the original source. Copies of this dataset are published on GitHub at https://github.com/fmddoctor/state-of-direct-care, on Hugging Face at https://huggingface.co/datasets/findmydirectdoctor/state-of-direct-care and on Zenodo at https://doi.org/10.5281/zenodo.24663861 (that link always opens the newest version, and this version is https://doi.org/10.5281/zenodo.24663862).
+The data downloads page on the website is the original source. Copies of this dataset are published on GitHub at https://github.com/fmddoctor/state-of-direct-care, on Hugging Face at https://huggingface.co/datasets/findmydirectdoctor/state-of-direct-care, on Kaggle at https://www.kaggle.com/datasets/findmydirectdoctor/state-of-direct-care-dpc-and-concierge-counts and on Zenodo at https://doi.org/10.5281/zenodo.24663861 (that link always opens the newest version, and this version is https://doi.org/10.5281/zenodo.24663862).
 
 ## Files
 
@@ -111,6 +111,10 @@ The checks that we ran on the files in this package are in CHECKS.md.
 The methodology page says that the numbers are recomputed once a week and saved as a snapshot. The changelog shows that snapshots can be published more often than that. It has 14 published snapshot dates for the 15 days from 2026-11-15 to 2026-11-29. The website pages always show one snapshot. The changelog shows one line for each date of a published snapshot. If more than one snapshot was saved on the same day, only the latest one is shown.
 
 This package holds the snapshot for 2026-11-29 only. It does not change when the website publishes a newer snapshot.
+
+## Who maintains this dataset
+
+Maintained by Harsha Moole, MD, co-founder of FindMyDirectDoctor. His research publications are listed on Google Scholar at https://scholar.google.com/citations?user=qAtsWqkAAAAJ.
 
 ## Record-level data
 

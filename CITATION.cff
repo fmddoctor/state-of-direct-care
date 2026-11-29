@@ -4,6 +4,9 @@ type: dataset
 title: "State of Direct Care: Counts of Direct Primary Care (DPC), Concierge and Cash-Pay Clinicians Tracked by FindMyDirectDoctor in the United States"
 authors:
   - name: "Find My Direct Doctor LLC"
+  - family-names: "Moole"
+    given-names: "Harsha"
+    affiliation: "Find My Direct Doctor LLC"
 version: "2026.11.29"
 date-released: 2026-11-29
 url: "https://www.findmydirectdoctor.com/direct-care-statistics"
