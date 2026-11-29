@@ -1,4 +1,4 @@
-# State of Direct Care: counts of clinicians tracked in the FindMyDirectDoctor Direct Care Database
+# State of Direct Care: Counts of Direct Primary Care (DPC), Concierge and Cash-Pay Clinicians Tracked by FindMyDirectDoctor in the United States
 
 Publisher: Find My Direct Doctor LLC. Source: FindMyDirectDoctor Direct Care Database. Data as of 2026-11-29 (November 29, 2026). Version 2026.11.29.
 
@@ -18,7 +18,7 @@ Pages on the website that go with this dataset:
 - How to cite: https://www.findmydirectdoctor.com/direct-care-statistics/cite
 - Changelog: https://www.findmydirectdoctor.com/direct-care-statistics/changelog
 
-The data downloads page on the website is the original source. Copies of this dataset are published on GitHub at https://github.com/fmddoctor/state-of-direct-care, on Hugging Face at https://huggingface.co/datasets/findmydirectdoctor/state-of-direct-care and on Zenodo at https://doi.org/10.5281/zenodo.24663862.
+The data downloads page on the website is the original source. Copies of this dataset are published on GitHub at https://github.com/fmddoctor/state-of-direct-care, on Hugging Face at https://huggingface.co/datasets/findmydirectdoctor/state-of-direct-care and on Zenodo at https://doi.org/10.5281/zenodo.24663861 (that link always opens the newest version, and this version is https://doi.org/10.5281/zenodo.24663862).
 
 ## Files
 

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "State of Direct Care: counts of clinicians tracked in the FindMyDirectDoctor Direct Care Database"
+title: "State of Direct Care: Counts of Direct Primary Care (DPC), Concierge and Cash-Pay Clinicians Tracked by FindMyDirectDoctor in the United States"
 authors:
   - name: "Find My Direct Doctor LLC"
 version: "2026.11.29"

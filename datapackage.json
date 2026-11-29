@@ -1,7 +1,7 @@
 {
   "profile": "tabular-data-package",
   "name": "state-of-direct-care",
-  "title": "State of Direct Care: counts of clinicians tracked in the FindMyDirectDoctor Direct Care Database",
+  "title": "State of Direct Care: Counts of Direct Primary Care (DPC), Concierge and Cash-Pay Clinicians Tracked by FindMyDirectDoctor in the United States",
   "version": "2026.11.29",
   "created": "2026-11-29T16:00:00-06:00",
   "description": "Counts of the clinicians that the FindMyDirectDoctor Direct Care Database tracks, as of 2026-11-29, by state, city, specialty and practice model. The files contain counts only. This is not a count of every direct care clinician in the United States.",

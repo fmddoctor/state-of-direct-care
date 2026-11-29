@@ -1,5 +1,5 @@
 {
-  "title": "State of Direct Care: counts of clinicians tracked in the FindMyDirectDoctor Direct Care Database",
+  "title": "State of Direct Care: Counts of Direct Primary Care (DPC), Concierge and Cash-Pay Clinicians Tracked by FindMyDirectDoctor in the United States",
   "upload_type": "dataset",
   "description": "Counts of the cash-pay, direct primary care and concierge clinicians that the FindMyDirectDoctor Direct Care Database tracks, by state, city, specialty and practice model, as of 2026-11-29. On that date the database tracks 18,475 clinicians. The files contain counts only and never include a clinician name, a practice name, an address, a phone number or an email. This is not a count of every such clinician in the United States. A clinician who is not in the database is not counted. Five CSV files are included: national, by state, by state and practice model, by city and by specialty. Cities and specialties with fewer than 3 clinicians are added up in one Other row. City names are joined across common spellings, for example St and Saint. Record-level research data, including history over time, is available from FindMyDirectDoctor under a separate license. Please credit FindMyDirectDoctor Direct Care Database, Find My Direct Doctor LLC, and link to https://www.findmydirectdoctor.com/direct-care-statistics.",
   "version": "2026.11.29",
