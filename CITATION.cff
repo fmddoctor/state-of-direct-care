@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "State of Direct Care: counts of clinicians tracked in the FindMyDirectDoctor Direct Care Database"
+authors:
+  - name: "Find My Direct Doctor LLC"
+version: "2026.11.29"
+date-released: 2026-11-29
+url: "https://www.findmydirectdoctor.com/direct-care-statistics"
+doi: 10.5281/zenodo.24663862
+repository: "https://github.com/fmddoctor/state-of-direct-care"
+license: CC-BY-4.0
+abstract: "Counts of the cash-pay, direct primary care and concierge clinicians that the FindMyDirectDoctor Direct Care Database tracks, by state, city, specialty and practice model, as of 2026-11-29. The files contain counts only. This is not a count of every such clinician in the United States."
+keywords:
+  - direct primary care
+  - concierge medicine
+  - cash-pay healthcare
+  - healthcare workforce
+  - United States

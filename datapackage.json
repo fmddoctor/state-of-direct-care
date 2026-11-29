@@ -1,0 +1,230 @@
+{
+  "profile": "tabular-data-package",
+  "name": "state-of-direct-care",
+  "title": "State of Direct Care: counts of clinicians tracked in the FindMyDirectDoctor Direct Care Database",
+  "version": "2026.11.29",
+  "created": "2026-11-29T16:00:00-06:00",
+  "description": "Counts of the clinicians that the FindMyDirectDoctor Direct Care Database tracks, as of 2026-11-29, by state, city, specialty and practice model. The files contain counts only. This is not a count of every direct care clinician in the United States.",
+  "homepage": "https://www.findmydirectdoctor.com/direct-care-statistics",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Find My Direct Doctor LLC",
+      "role": "publisher"
+    }
+  ],
+  "keywords": [
+    "direct primary care",
+    "concierge medicine",
+    "cash-pay healthcare",
+    "united states"
+  ],
+  "resources": [
+    {
+      "name": "national",
+      "path": "data/national.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "This is the snapshot date, written year-month-day.",
+            "format": "%Y-%m-%d"
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "This is the name of the national number."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "This is the number for the metric. It is a count of clinicians, except for practices, which is a count of practices."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-state",
+      "path": "data/by-state.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "This is the snapshot date, written year-month-day.",
+            "format": "%Y-%m-%d"
+          },
+          {
+            "name": "state_code",
+            "type": "string",
+            "description": "This is the two-letter code of the state or area."
+          },
+          {
+            "name": "state_name",
+            "type": "string",
+            "description": "This is the name of the state or area."
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "This is the place of the state when states are sorted by clinicians tracked, from most to fewest. States with the same count share the same rank, and the next rank is skipped."
+          },
+          {
+            "name": "clinicians",
+            "type": "integer",
+            "description": "This is the number of clinicians tracked in the state."
+          },
+          {
+            "name": "share_of_all_clinicians_percent",
+            "type": "number",
+            "description": "This is the state's clinicians as a percent of the national total, rounded to one decimal place."
+          },
+          {
+            "name": "clinicians_per_100000_residents",
+            "type": "number",
+            "description": "This is the number of clinicians tracked for every 100,000 residents, using U.S. Census Bureau Vintage 2024 population estimates (July 1, 2024). It is empty for Puerto Rico (PR) and the Virgin Islands (VI)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-state-and-model",
+      "path": "data/by-state-and-model.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "This is the snapshot date, written year-month-day.",
+            "format": "%Y-%m-%d"
+          },
+          {
+            "name": "state_code",
+            "type": "string",
+            "description": "This is the two-letter code of the state or area."
+          },
+          {
+            "name": "state_name",
+            "type": "string",
+            "description": "This is the name of the state or area."
+          },
+          {
+            "name": "practice_model",
+            "type": "string",
+            "description": "This is either direct_primary_care or concierge_and_cash_pay."
+          },
+          {
+            "name": "clinicians",
+            "type": "integer",
+            "description": "This is the number of clinicians tracked in the state with that practice model."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-city",
+      "path": "data/by-city.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "This is the snapshot date, written year-month-day.",
+            "format": "%Y-%m-%d"
+          },
+          {
+            "name": "state_code",
+            "type": "string",
+            "description": "This is the two-letter code of the state or area."
+          },
+          {
+            "name": "state_name",
+            "type": "string",
+            "description": "This is the name of the state or area."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "This is the city written on the clinicians' profiles. Cities with fewer than 3 clinicians, and clinicians with no city, are added up in the row named Other cities and towns. City names are joined across common spellings, for example St and Saint."
+          },
+          {
+            "name": "clinicians",
+            "type": "integer",
+            "description": "This is the number of clinicians tracked in the city or in the Other cities and towns group."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-specialty",
+      "path": "data/by-specialty.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "This is the snapshot date, written year-month-day.",
+            "format": "%Y-%m-%d"
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": "This is either United States or the name of one state or area."
+          },
+          {
+            "name": "specialty",
+            "type": "string",
+            "description": "This is the primary public specialty. Specialties with fewer than 3 clinicians in the scope are added up in the row named Other specialties."
+          },
+          {
+            "name": "clinicians",
+            "type": "integer",
+            "description": "This is the number of clinicians tracked with the specialty in the scope."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
