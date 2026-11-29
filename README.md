@@ -112,6 +112,10 @@ The methodology page says that the numbers are recomputed once a week and saved 
 
 This package holds the snapshot for 2026-11-29 only. It does not change when the website publishes a newer snapshot.
 
+## Record-level data
+
+This dataset has counts only. Record-level research data, including history over time, is available from FindMyDirectDoctor under a separate license. To ask about it, please use the contact page at https://www.findmydirectdoctor.com/contact-us.
+
 ## License and credit
 
 The data is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). You may copy, share and build on the data, even for business use, as long as you give credit and say if you made changes.
