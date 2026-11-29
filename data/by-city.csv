@@ -1,0 +1,1321 @@
+as_of,state_code,state_name,city,clinicians
+2026-11-29,AK,Alaska,Anchorage,25
+2026-11-29,AK,Alaska,Homer,3
+2026-11-29,AK,Alaska,Other cities and towns,4
+2026-11-29,AL,Alabama,Birmingham,35
+2026-11-29,AL,Alabama,Huntsville,18
+2026-11-29,AL,Alabama,Fairhope,13
+2026-11-29,AL,Alabama,Tuscaloosa,13
+2026-11-29,AL,Alabama,Homewood,12
+2026-11-29,AL,Alabama,Madison,12
+2026-11-29,AL,Alabama,Vestavia Hills,12
+2026-11-29,AL,Alabama,Athens,10
+2026-11-29,AL,Alabama,Enterprise,10
+2026-11-29,AL,Alabama,Mobile,10
+2026-11-29,AL,Alabama,Trussville,7
+2026-11-29,AL,Alabama,Dothan,6
+2026-11-29,AL,Alabama,Montgomery,6
+2026-11-29,AL,Alabama,Ozark,6
+2026-11-29,AL,Alabama,Jasper,5
+2026-11-29,AL,Alabama,Prattville,5
+2026-11-29,AL,Alabama,Albertville,4
+2026-11-29,AL,Alabama,Auburn,4
+2026-11-29,AL,Alabama,Fort Payne,4
+2026-11-29,AL,Alabama,Pelham,4
+2026-11-29,AL,Alabama,Cullman,3
+2026-11-29,AL,Alabama,Decatur,3
+2026-11-29,AL,Alabama,Guntersville,3
+2026-11-29,AL,Alabama,Hoover,3
+2026-11-29,AL,Alabama,Mountain Brook,3
+2026-11-29,AL,Alabama,Other cities and towns,24
+2026-11-29,AR,Arkansas,Little Rock,42
+2026-11-29,AR,Arkansas,Rogers,11
+2026-11-29,AR,Arkansas,Bentonville,7
+2026-11-29,AR,Arkansas,Arkadelphia,4
+2026-11-29,AR,Arkansas,Conway,4
+2026-11-29,AR,Arkansas,Fayetteville,4
+2026-11-29,AR,Arkansas,Searcy,4
+2026-11-29,AR,Arkansas,North Little Rock,3
+2026-11-29,AR,Arkansas,Other cities and towns,19
+2026-11-29,AZ,Arizona,Scottsdale,157
+2026-11-29,AZ,Arizona,Phoenix,99
+2026-11-29,AZ,Arizona,Tucson,61
+2026-11-29,AZ,Arizona,Mesa,53
+2026-11-29,AZ,Arizona,Glendale,46
+2026-11-29,AZ,Arizona,Gilbert,45
+2026-11-29,AZ,Arizona,Avondale,33
+2026-11-29,AZ,Arizona,Tempe,23
+2026-11-29,AZ,Arizona,Chandler,17
+2026-11-29,AZ,Arizona,Peoria,17
+2026-11-29,AZ,Arizona,Prescott,17
+2026-11-29,AZ,Arizona,Lake Havasu City,8
+2026-11-29,AZ,Arizona,Paradise Valley,7
+2026-11-29,AZ,Arizona,Surprise,7
+2026-11-29,AZ,Arizona,Flagstaff,5
+2026-11-29,AZ,Arizona,Goodyear,5
+2026-11-29,AZ,Arizona,Fountain Hills,4
+2026-11-29,AZ,Arizona,Payson,4
+2026-11-29,AZ,Arizona,Cottonwood,3
+2026-11-29,AZ,Arizona,Kingman,3
+2026-11-29,AZ,Arizona,San Tan Valley,3
+2026-11-29,AZ,Arizona,Show Low,3
+2026-11-29,AZ,Arizona,Sierra Vista,3
+2026-11-29,AZ,Arizona,Yuma,3
+2026-11-29,AZ,Arizona,Other cities and towns,29
+2026-11-29,CA,California,San Francisco,212
+2026-11-29,CA,California,Los Angeles,120
+2026-11-29,CA,California,Newport Beach,107
+2026-11-29,CA,California,Beverly Hills,77
+2026-11-29,CA,California,San Diego,73
+2026-11-29,CA,California,Torrance,52
+2026-11-29,CA,California,Alamo,38
+2026-11-29,CA,California,Sacramento,38
+2026-11-29,CA,California,Fresno,34
+2026-11-29,CA,California,Pasadena,31
+2026-11-29,CA,California,Santa Monica,31
+2026-11-29,CA,California,Irvine,29
+2026-11-29,CA,California,Thousand Oaks,29
+2026-11-29,CA,California,Menlo Park,28
+2026-11-29,CA,California,Burbank,27
+2026-11-29,CA,California,Los Gatos,27
+2026-11-29,CA,California,Palo Alto,25
+2026-11-29,CA,California,San Jose,25
+2026-11-29,CA,California,Santa Barbara,25
+2026-11-29,CA,California,Walnut Creek,25
+2026-11-29,CA,California,La Jolla,24
+2026-11-29,CA,California,Long Beach,23
+2026-11-29,CA,California,Oakland,22
+2026-11-29,CA,California,West Hollywood,21
+2026-11-29,CA,California,Bakersfield,20
+2026-11-29,CA,California,Encinitas,19
+2026-11-29,CA,California,San Luis Obispo,18
+2026-11-29,CA,California,Sunnyvale,18
+2026-11-29,CA,California,Carlsbad,17
+2026-11-29,CA,California,Monterey,17
+2026-11-29,CA,California,Glendale,16
+2026-11-29,CA,California,Laguna Niguel,16
+2026-11-29,CA,California,Laguna Woods,16
+2026-11-29,CA,California,San Mateo,16
+2026-11-29,CA,California,San Ramon,14
+2026-11-29,CA,California,Encino,13
+2026-11-29,CA,California,Manteca,13
+2026-11-29,CA,California,Santa Cruz,13
+2026-11-29,CA,California,Temecula,13
+2026-11-29,CA,California,Berkeley,12
+2026-11-29,CA,California,Mill Valley,12
+2026-11-29,CA,California,Modesto,12
+2026-11-29,CA,California,Redlands,12
+2026-11-29,CA,California,Redwood City,12
+2026-11-29,CA,California,Aliso Viejo,11
+2026-11-29,CA,California,Fontana,11
+2026-11-29,CA,California,Huntington Beach,11
+2026-11-29,CA,California,Manhattan Beach,11
+2026-11-29,CA,California,Fremont,10
+2026-11-29,CA,California,Livermore,10
+2026-11-29,CA,California,Monterey Park,10
+2026-11-29,CA,California,Mountain View,10
+2026-11-29,CA,California,Murrieta,10
+2026-11-29,CA,California,Santa Rosa,10
+2026-11-29,CA,California,Anaheim,9
+2026-11-29,CA,California,Campbell,9
+2026-11-29,CA,California,Costa Mesa,9
+2026-11-29,CA,California,Fullerton,9
+2026-11-29,CA,California,Laguna Hills,9
+2026-11-29,CA,California,Portola Valley,9
+2026-11-29,CA,California,San Rafael,9
+2026-11-29,CA,California,Studio City,9
+2026-11-29,CA,California,Tarzana,9
+2026-11-29,CA,California,Camarillo,8
+2026-11-29,CA,California,Greenbrae,8
+2026-11-29,CA,California,Ontario,8
+2026-11-29,CA,California,Orinda,8
+2026-11-29,CA,California,Palm Desert,8
+2026-11-29,CA,California,Pomona,8
+2026-11-29,CA,California,Rancho Cucamonga,8
+2026-11-29,CA,California,Rancho Mirage,8
+2026-11-29,CA,California,Solana Beach,8
+2026-11-29,CA,California,Corona,7
+2026-11-29,CA,California,Danville,7
+2026-11-29,CA,California,Folsom,7
+2026-11-29,CA,California,Lafayette,7
+2026-11-29,CA,California,Larkspur,7
+2026-11-29,CA,California,Rocklin,7
+2026-11-29,CA,California,Rolling Hills Estates,7
+2026-11-29,CA,California,Roseville,7
+2026-11-29,CA,California,Sherman Oaks,7
+2026-11-29,CA,California,Woodside,7
+2026-11-29,CA,California,East Palo Alto,6
+2026-11-29,CA,California,Mission Viejo,6
+2026-11-29,CA,California,Napa,6
+2026-11-29,CA,California,Riverside,6
+2026-11-29,CA,California,San Juan Capistrano,6
+2026-11-29,CA,California,Visalia,6
+2026-11-29,CA,California,Westlake Village,6
+2026-11-29,CA,California,Calabasas,5
+2026-11-29,CA,California,Foster City,5
+2026-11-29,CA,California,Fountain Valley,5
+2026-11-29,CA,California,Gilroy,5
+2026-11-29,CA,California,Ladera Ranch,5
+2026-11-29,CA,California,Oceanside,5
+2026-11-29,CA,California,Orange,5
+2026-11-29,CA,California,Palmdale,5
+2026-11-29,CA,California,San Leandro,5
+2026-11-29,CA,California,Santa Clarita,5
+2026-11-29,CA,California,Santa Maria,5
+2026-11-29,CA,California,Upland,5
+2026-11-29,CA,California,Woodland Hills,5
+2026-11-29,CA,California,Arcadia,4
+2026-11-29,CA,California,Burlingame,4
+2026-11-29,CA,California,Chico,4
+2026-11-29,CA,California,Clovis,4
+2026-11-29,CA,California,Concord,4
+2026-11-29,CA,California,Culver City,4
+2026-11-29,CA,California,Davis,4
+2026-11-29,CA,California,Dublin,4
+2026-11-29,CA,California,El Dorado Hills,4
+2026-11-29,CA,California,El Segundo,4
+2026-11-29,CA,California,Emeryville,4
+2026-11-29,CA,California,Fortuna,4
+2026-11-29,CA,California,Garden Grove,4
+2026-11-29,CA,California,Los Altos,4
+2026-11-29,CA,California,Oxnard,4
+2026-11-29,CA,California,Palm Springs,4
+2026-11-29,CA,California,Paso Robles,4
+2026-11-29,CA,California,Redding,4
+2026-11-29,CA,California,Redondo Beach,4
+2026-11-29,CA,California,San Clemente,4
+2026-11-29,CA,California,Valencia,4
+2026-11-29,CA,California,Ventura,4
+2026-11-29,CA,California,Victorville,4
+2026-11-29,CA,California,Alameda,3
+2026-11-29,CA,California,Arroyo Grande,3
+2026-11-29,CA,California,Avila Beach,3
+2026-11-29,CA,California,Chula Vista,3
+2026-11-29,CA,California,Coronado,3
+2026-11-29,CA,California,Corte Madera,3
+2026-11-29,CA,California,La Mesa,3
+2026-11-29,CA,California,La Quinta,3
+2026-11-29,CA,California,Lawndale,3
+2026-11-29,CA,California,Lincoln,3
+2026-11-29,CA,California,Los Alamitos,3
+2026-11-29,CA,California,Pismo Beach,3
+2026-11-29,CA,California,Pleasanton,3
+2026-11-29,CA,California,Saint Helena,3
+2026-11-29,CA,California,San Anselmo,3
+2026-11-29,CA,California,Santa Clara,3
+2026-11-29,CA,California,Simi Valley,3
+2026-11-29,CA,California,South Pasadena,3
+2026-11-29,CA,California,Toluca Lake,3
+2026-11-29,CA,California,Other cities and towns,164
+2026-11-29,CO,Colorado,Denver,92
+2026-11-29,CO,Colorado,Colorado Springs,63
+2026-11-29,CO,Colorado,Boulder,38
+2026-11-29,CO,Colorado,Littleton,38
+2026-11-29,CO,Colorado,Fort Collins,37
+2026-11-29,CO,Colorado,Lone Tree,24
+2026-11-29,CO,Colorado,Castle Rock,17
+2026-11-29,CO,Colorado,Grand Junction,16
+2026-11-29,CO,Colorado,Greenwood Village,16
+2026-11-29,CO,Colorado,Centennial,14
+2026-11-29,CO,Colorado,Lakewood,12
+2026-11-29,CO,Colorado,Arvada,11
+2026-11-29,CO,Colorado,Aurora,10
+2026-11-29,CO,Colorado,Montrose,10
+2026-11-29,CO,Colorado,Westminster,10
+2026-11-29,CO,Colorado,Englewood,9
+2026-11-29,CO,Colorado,Durango,8
+2026-11-29,CO,Colorado,Erie,8
+2026-11-29,CO,Colorado,Brighton,7
+2026-11-29,CO,Colorado,Parker,7
+2026-11-29,CO,Colorado,Wheat Ridge,7
+2026-11-29,CO,Colorado,Golden,6
+2026-11-29,CO,Colorado,Greeley,6
+2026-11-29,CO,Colorado,Lafayette,6
+2026-11-29,CO,Colorado,Longmont,6
+2026-11-29,CO,Colorado,Loveland,6
+2026-11-29,CO,Colorado,Pueblo,5
+2026-11-29,CO,Colorado,Steamboat Springs,5
+2026-11-29,CO,Colorado,Aspen,4
+2026-11-29,CO,Colorado,Louisville,4
+2026-11-29,CO,Colorado,Monument,4
+2026-11-29,CO,Colorado,Basalt,3
+2026-11-29,CO,Colorado,Highlands Ranch,3
+2026-11-29,CO,Colorado,Johnstown,3
+2026-11-29,CO,Colorado,Northglenn,3
+2026-11-29,CO,Colorado,Superior,3
+2026-11-29,CO,Colorado,Other cities and towns,40
+2026-11-29,CT,Connecticut,Greenwich,23
+2026-11-29,CT,Connecticut,Stamford,14
+2026-11-29,CT,Connecticut,Westport,11
+2026-11-29,CT,Connecticut,Farmington,10
+2026-11-29,CT,Connecticut,Norwalk,9
+2026-11-29,CT,Connecticut,Fairfield,5
+2026-11-29,CT,Connecticut,New Haven,5
+2026-11-29,CT,Connecticut,Danbury,4
+2026-11-29,CT,Connecticut,Hamden,4
+2026-11-29,CT,Connecticut,Milford,4
+2026-11-29,CT,Connecticut,Orange,4
+2026-11-29,CT,Connecticut,Ridgefield,4
+2026-11-29,CT,Connecticut,Wilton,4
+2026-11-29,CT,Connecticut,Branford,3
+2026-11-29,CT,Connecticut,Darien,3
+2026-11-29,CT,Connecticut,Glastonbury,3
+2026-11-29,CT,Connecticut,Guilford,3
+2026-11-29,CT,Connecticut,New Canaan,3
+2026-11-29,CT,Connecticut,Putnam,3
+2026-11-29,CT,Connecticut,Southbury,3
+2026-11-29,CT,Connecticut,Trumbull,3
+2026-11-29,CT,Connecticut,Other cities and towns,47
+2026-11-29,DC,District of Columbia,Washington,116
+2026-11-29,DE,Delaware,Wilmington,35
+2026-11-29,DE,Delaware,Newark,13
+2026-11-29,DE,Delaware,Lewes,9
+2026-11-29,DE,Delaware,Middletown,6
+2026-11-29,DE,Delaware,Milford,3
+2026-11-29,DE,Delaware,Other cities and towns,9
+2026-11-29,FL,Florida,Tampa,109
+2026-11-29,FL,Florida,Boca Raton,98
+2026-11-29,FL,Florida,Sarasota,77
+2026-11-29,FL,Florida,Naples,71
+2026-11-29,FL,Florida,Orlando,71
+2026-11-29,FL,Florida,Miami,60
+2026-11-29,FL,Florida,Jacksonville,54
+2026-11-29,FL,Florida,Fort Lauderdale,47
+2026-11-29,FL,Florida,St. Petersburg,46
+2026-11-29,FL,Florida,Gainesville,39
+2026-11-29,FL,Florida,Miami Beach,38
+2026-11-29,FL,Florida,Winter Park,34
+2026-11-29,FL,Florida,Fort Myers,33
+2026-11-29,FL,Florida,Ocala,33
+2026-11-29,FL,Florida,Jupiter,32
+2026-11-29,FL,Florida,Palm Beach Gardens,32
+2026-11-29,FL,Florida,Port St. Lucie,32
+2026-11-29,FL,Florida,Coral Gables,30
+2026-11-29,FL,Florida,West Palm Beach,30
+2026-11-29,FL,Florida,Tallahassee,27
+2026-11-29,FL,Florida,Clearwater,26
+2026-11-29,FL,Florida,Lakeland,24
+2026-11-29,FL,Florida,Bonita Springs,21
+2026-11-29,FL,Florida,Brandon,20
+2026-11-29,FL,Florida,Punta Gorda,20
+2026-11-29,FL,Florida,Stuart,20
+2026-11-29,FL,Florida,Cape Coral,19
+2026-11-29,FL,Florida,Vero Beach,19
+2026-11-29,FL,Florida,Lutz,18
+2026-11-29,FL,Florida,Orange Park,18
+2026-11-29,FL,Florida,Delray Beach,17
+2026-11-29,FL,Florida,Wellington,17
+2026-11-29,FL,Florida,Melbourne,16
+2026-11-29,FL,Florida,Boynton Beach,15
+2026-11-29,FL,Florida,Bradenton,15
+2026-11-29,FL,Florida,Coral Springs,15
+2026-11-29,FL,Florida,DeBary,15
+2026-11-29,FL,Florida,Altamonte Springs,13
+2026-11-29,FL,Florida,Aventura,13
+2026-11-29,FL,Florida,Lake Mary,13
+2026-11-29,FL,Florida,Maitland,13
+2026-11-29,FL,Florida,Pembroke Pines,13
+2026-11-29,FL,Florida,Pensacola,13
+2026-11-29,FL,Florida,Hollywood,12
+2026-11-29,FL,Florida,Palm Beach,12
+2026-11-29,FL,Florida,Port Charlotte,12
+2026-11-29,FL,Florida,Sebastian,12
+2026-11-29,FL,Florida,Deerfield Beach,11
+2026-11-29,FL,Florida,New Port Richey,11
+2026-11-29,FL,Florida,Oviedo,11
+2026-11-29,FL,Florida,Palm Harbor,11
+2026-11-29,FL,Florida,Plantation,11
+2026-11-29,FL,Florida,Jacksonville Beach,10
+2026-11-29,FL,Florida,Miramar,10
+2026-11-29,FL,Florida,Palm Bay,10
+2026-11-29,FL,Florida,Pompano Beach,10
+2026-11-29,FL,Florida,St. Augustine,10
+2026-11-29,FL,Florida,Winter Garden,10
+2026-11-29,FL,Florida,Atlantis,9
+2026-11-29,FL,Florida,Sun City Center,9
+2026-11-29,FL,Florida,Wesley Chapel,9
+2026-11-29,FL,Florida,Destin,8
+2026-11-29,FL,Florida,Temple Terrace,8
+2026-11-29,FL,Florida,Apopka,7
+2026-11-29,FL,Florida,Hallandale Beach,7
+2026-11-29,FL,Florida,Lakewood Ranch,7
+2026-11-29,FL,Florida,Ponte Vedra Beach,7
+2026-11-29,FL,Florida,Weston,7
+2026-11-29,FL,Florida,Bay Harbor Islands,6
+2026-11-29,FL,Florida,Casselberry,6
+2026-11-29,FL,Florida,Indialantic,6
+2026-11-29,FL,Florida,Ormond Beach,6
+2026-11-29,FL,Florida,Port Orange,6
+2026-11-29,FL,Florida,Rockledge,6
+2026-11-29,FL,Florida,Winter Haven,6
+2026-11-29,FL,Florida,Celebration,5
+2026-11-29,FL,Florida,Clermont,5
+2026-11-29,FL,Florida,Fort Walton Beach,5
+2026-11-29,FL,Florida,Key Largo,5
+2026-11-29,FL,Florida,Key West,5
+2026-11-29,FL,Florida,Margate,5
+2026-11-29,FL,Florida,Newberry,5
+2026-11-29,FL,Florida,Niceville,5
+2026-11-29,FL,Florida,North Port,5
+2026-11-29,FL,Florida,Palm City,5
+2026-11-29,FL,Florida,Panama City,5
+2026-11-29,FL,Florida,Ponte Vedra,5
+2026-11-29,FL,Florida,Royal Palm Beach,5
+2026-11-29,FL,Florida,Sanford,5
+2026-11-29,FL,Florida,South Miami,5
+2026-11-29,FL,Florida,The Villages,5
+2026-11-29,FL,Florida,Venice,5
+2026-11-29,FL,Florida,Davie,4
+2026-11-29,FL,Florida,Doral,4
+2026-11-29,FL,Florida,Largo,4
+2026-11-29,FL,Florida,Longboat Key,4
+2026-11-29,FL,Florida,Marathon,4
+2026-11-29,FL,Florida,Merritt Island,4
+2026-11-29,FL,Florida,Pace,4
+2026-11-29,FL,Florida,Palm Coast,4
+2026-11-29,FL,Florida,Pinellas Park,4
+2026-11-29,FL,Florida,St Johns,4
+2026-11-29,FL,Florida,St. Cloud,4
+2026-11-29,FL,Florida,Trinity,4
+2026-11-29,FL,Florida,Zephyrhills,4
+2026-11-29,FL,Florida,Estero,3
+2026-11-29,FL,Florida,Fruit Cove,3
+2026-11-29,FL,Florida,Gulf Breeze,3
+2026-11-29,FL,Florida,Hialeah,3
+2026-11-29,FL,Florida,Juno Beach,3
+2026-11-29,FL,Florida,Lady Lake,3
+2026-11-29,FL,Florida,Lake Butler,3
+2026-11-29,FL,Florida,Lake City,3
+2026-11-29,FL,Florida,Longwood,3
+2026-11-29,FL,Florida,Miami Lakes,3
+2026-11-29,FL,Florida,Mt. Dora,3
+2026-11-29,FL,Florida,North Miami,3
+2026-11-29,FL,Florida,North Miami Beach,3
+2026-11-29,FL,Florida,Orange City,3
+2026-11-29,FL,Florida,Palm Springs,3
+2026-11-29,FL,Florida,Riverview,3
+2026-11-29,FL,Florida,Safety Harbor,3
+2026-11-29,FL,Florida,Tavernier,3
+2026-11-29,FL,Florida,Other cities and towns,126
+2026-11-29,GA,Georgia,Atlanta,164
+2026-11-29,GA,Georgia,Augusta,50
+2026-11-29,GA,Georgia,Alpharetta,41
+2026-11-29,GA,Georgia,Savannah,40
+2026-11-29,GA,Georgia,Sandy Springs,20
+2026-11-29,GA,Georgia,Decatur,19
+2026-11-29,GA,Georgia,Marietta,16
+2026-11-29,GA,Georgia,Dalton,12
+2026-11-29,GA,Georgia,Valdosta,12
+2026-11-29,GA,Georgia,Kennesaw,11
+2026-11-29,GA,Georgia,Peachtree City,11
+2026-11-29,GA,Georgia,Roswell,10
+2026-11-29,GA,Georgia,Cumming,8
+2026-11-29,GA,Georgia,Athens,7
+2026-11-29,GA,Georgia,Carrollton,7
+2026-11-29,GA,Georgia,Dacula,7
+2026-11-29,GA,Georgia,Suwanee,7
+2026-11-29,GA,Georgia,Woodstock,7
+2026-11-29,GA,Georgia,Columbus,6
+2026-11-29,GA,Georgia,Eatonton,6
+2026-11-29,GA,Georgia,Evans,6
+2026-11-29,GA,Georgia,Lawrenceville,6
+2026-11-29,GA,Georgia,Watkinsville,6
+2026-11-29,GA,Georgia,Norcross,5
+2026-11-29,GA,Georgia,Pooler,5
+2026-11-29,GA,Georgia,Tifton,5
+2026-11-29,GA,Georgia,Gainesville,4
+2026-11-29,GA,Georgia,Hinesville,4
+2026-11-29,GA,Georgia,Richmond Hill,4
+2026-11-29,GA,Georgia,Statesboro,4
+2026-11-29,GA,Georgia,Thomasville,4
+2026-11-29,GA,Georgia,Acworth,3
+2026-11-29,GA,Georgia,Albany,3
+2026-11-29,GA,Georgia,Brunswick,3
+2026-11-29,GA,Georgia,Calhoun,3
+2026-11-29,GA,Georgia,Canton,3
+2026-11-29,GA,Georgia,Cartersville,3
+2026-11-29,GA,Georgia,Johns Creek,3
+2026-11-29,GA,Georgia,Macon,3
+2026-11-29,GA,Georgia,Martinez,3
+2026-11-29,GA,Georgia,Nashville,3
+2026-11-29,GA,Georgia,Newnan,3
+2026-11-29,GA,Georgia,Senoia,3
+2026-11-29,GA,Georgia,St. Simons Island,3
+2026-11-29,GA,Georgia,Warner Robins,3
+2026-11-29,GA,Georgia,Other cities and towns,54
+2026-11-29,HI,Hawaii,Honolulu,52
+2026-11-29,HI,Hawaii,Kihei,3
+2026-11-29,HI,Hawaii,Other cities and towns,22
+2026-11-29,IA,Iowa,Sioux City,19
+2026-11-29,IA,Iowa,West Des Moines,17
+2026-11-29,IA,Iowa,Clive,8
+2026-11-29,IA,Iowa,Davenport,6
+2026-11-29,IA,Iowa,Coralville,5
+2026-11-29,IA,Iowa,Iowa City,5
+2026-11-29,IA,Iowa,Ames,3
+2026-11-29,IA,Iowa,Bettendorf,3
+2026-11-29,IA,Iowa,Cedar Rapids,3
+2026-11-29,IA,Iowa,Other cities and towns,24
+2026-11-29,ID,Idaho,Boise,26
+2026-11-29,ID,Idaho,Meridian,18
+2026-11-29,ID,Idaho,Coeur d'Alene,14
+2026-11-29,ID,Idaho,Hayden,14
+2026-11-29,ID,Idaho,Moscow,10
+2026-11-29,ID,Idaho,Sandpoint,9
+2026-11-29,ID,Idaho,Idaho Falls,7
+2026-11-29,ID,Idaho,Eagle,5
+2026-11-29,ID,Idaho,Post Falls,4
+2026-11-29,ID,Idaho,Other cities and towns,20
+2026-11-29,IL,Illinois,Chicago,138
+2026-11-29,IL,Illinois,Glenview,15
+2026-11-29,IL,Illinois,Oak Brook,12
+2026-11-29,IL,Illinois,Crystal Lake,11
+2026-11-29,IL,Illinois,Winnetka,11
+2026-11-29,IL,Illinois,Bartlett,9
+2026-11-29,IL,Illinois,Northbrook,9
+2026-11-29,IL,Illinois,Bannockburn,8
+2026-11-29,IL,Illinois,Highland Park,8
+2026-11-29,IL,Illinois,Hoffman Estates,8
+2026-11-29,IL,Illinois,Lake Forest,8
+2026-11-29,IL,Illinois,Arlington Heights,7
+2026-11-29,IL,Illinois,Naperville,7
+2026-11-29,IL,Illinois,Hinsdale,6
+2026-11-29,IL,Illinois,Orland Park,6
+2026-11-29,IL,Illinois,Rockford,6
+2026-11-29,IL,Illinois,Schaumburg,6
+2026-11-29,IL,Illinois,Buffalo Grove,5
+2026-11-29,IL,Illinois,Plainfield,5
+2026-11-29,IL,Illinois,Barrington,4
+2026-11-29,IL,Illinois,Bloomington,4
+2026-11-29,IL,Illinois,Downers Grove,4
+2026-11-29,IL,Illinois,Libertyville,4
+2026-11-29,IL,Illinois,Oak Park,4
+2026-11-29,IL,Illinois,Peoria,4
+2026-11-29,IL,Illinois,Skokie,4
+2026-11-29,IL,Illinois,Springfield,4
+2026-11-29,IL,Illinois,Westmont,4
+2026-11-29,IL,Illinois,Algonquin,3
+2026-11-29,IL,Illinois,Aurora,3
+2026-11-29,IL,Illinois,Belvidere,3
+2026-11-29,IL,Illinois,Elmhurst,3
+2026-11-29,IL,Illinois,Evergreen Park,3
+2026-11-29,IL,Illinois,Geneva,3
+2026-11-29,IL,Illinois,Gurnee,3
+2026-11-29,IL,Illinois,Joliet,3
+2026-11-29,IL,Illinois,La Grange,3
+2026-11-29,IL,Illinois,Oak Lawn,3
+2026-11-29,IL,Illinois,Park Ridge,3
+2026-11-29,IL,Illinois,Wilmette,3
+2026-11-29,IL,Illinois,Other cities and towns,101
+2026-11-29,IN,Indiana,Indianapolis,50
+2026-11-29,IN,Indiana,Carmel,49
+2026-11-29,IN,Indiana,Greenwood,23
+2026-11-29,IN,Indiana,Fort Wayne,17
+2026-11-29,IN,Indiana,Zionsville,13
+2026-11-29,IN,Indiana,Plainfield,10
+2026-11-29,IN,Indiana,Valparaiso,9
+2026-11-29,IN,Indiana,Evansville,7
+2026-11-29,IN,Indiana,Fishers,7
+2026-11-29,IN,Indiana,Lafayette,7
+2026-11-29,IN,Indiana,Noblesville,5
+2026-11-29,IN,Indiana,Crown Point,4
+2026-11-29,IN,Indiana,Mishawaka,4
+2026-11-29,IN,Indiana,Terre Haute,4
+2026-11-29,IN,Indiana,West Lafayette,4
+2026-11-29,IN,Indiana,Brownsburg,3
+2026-11-29,IN,Indiana,Columbus,3
+2026-11-29,IN,Indiana,Floyds Knobs,3
+2026-11-29,IN,Indiana,McCordsville,3
+2026-11-29,IN,Indiana,Merrillville,3
+2026-11-29,IN,Indiana,New Albany,3
+2026-11-29,IN,Indiana,Westfield,3
+2026-11-29,IN,Indiana,Other cities and towns,32
+2026-11-29,KS,Kansas,Overland Park,52
+2026-11-29,KS,Kansas,Wichita,48
+2026-11-29,KS,Kansas,Olathe,21
+2026-11-29,KS,Kansas,Topeka,20
+2026-11-29,KS,Kansas,Lawrence,13
+2026-11-29,KS,Kansas,Leawood,10
+2026-11-29,KS,Kansas,Andover,7
+2026-11-29,KS,Kansas,Kansas City,7
+2026-11-29,KS,Kansas,Hutchinson,6
+2026-11-29,KS,Kansas,Shawnee,5
+2026-11-29,KS,Kansas,Derby,4
+2026-11-29,KS,Kansas,Hays,4
+2026-11-29,KS,Kansas,Manhattan,4
+2026-11-29,KS,Kansas,Bonner Springs,3
+2026-11-29,KS,Kansas,Goddard,3
+2026-11-29,KS,Kansas,Lenexa,3
+2026-11-29,KS,Kansas,Prairie Village,3
+2026-11-29,KS,Kansas,Other cities and towns,23
+2026-11-29,KY,Kentucky,Louisville,77
+2026-11-29,KY,Kentucky,Lexington,25
+2026-11-29,KY,Kentucky,Prospect,11
+2026-11-29,KY,Kentucky,Florence,8
+2026-11-29,KY,Kentucky,Paducah,7
+2026-11-29,KY,Kentucky,Bowling Green,6
+2026-11-29,KY,Kentucky,Crestwood,5
+2026-11-29,KY,Kentucky,Elizabethtown,5
+2026-11-29,KY,Kentucky,Other cities and towns,28
+2026-11-29,LA,Louisiana,Metairie,35
+2026-11-29,LA,Louisiana,Baton Rouge,33
+2026-11-29,LA,Louisiana,New Orleans,32
+2026-11-29,LA,Louisiana,Shreveport,19
+2026-11-29,LA,Louisiana,Lafayette,16
+2026-11-29,LA,Louisiana,Bossier City,9
+2026-11-29,LA,Louisiana,Mandeville,9
+2026-11-29,LA,Louisiana,Lake Charles,8
+2026-11-29,LA,Louisiana,Covington,7
+2026-11-29,LA,Louisiana,Jonesboro,3
+2026-11-29,LA,Louisiana,Milams,3
+2026-11-29,LA,Louisiana,Monroe,3
+2026-11-29,LA,Louisiana,Slidell,3
+2026-11-29,LA,Louisiana,Other cities and towns,20
+2026-11-29,MA,Massachusetts,Boston,65
+2026-11-29,MA,Massachusetts,Wellesley,28
+2026-11-29,MA,Massachusetts,Hingham,25
+2026-11-29,MA,Massachusetts,Andover,22
+2026-11-29,MA,Massachusetts,Chestnut Hill,16
+2026-11-29,MA,Massachusetts,East Longmeadow,15
+2026-11-29,MA,Massachusetts,Newburyport,14
+2026-11-29,MA,Massachusetts,Wellesley Hills,13
+2026-11-29,MA,Massachusetts,Danvers,10
+2026-11-29,MA,Massachusetts,Newton,10
+2026-11-29,MA,Massachusetts,North Andover,9
+2026-11-29,MA,Massachusetts,Waltham,9
+2026-11-29,MA,Massachusetts,Cambridge,8
+2026-11-29,MA,Massachusetts,Worcester,7
+2026-11-29,MA,Massachusetts,Dedham,6
+2026-11-29,MA,Massachusetts,Needham,6
+2026-11-29,MA,Massachusetts,Wayland,6
+2026-11-29,MA,Massachusetts,Brookline,5
+2026-11-29,MA,Massachusetts,Melrose,5
+2026-11-29,MA,Massachusetts,Natick,5
+2026-11-29,MA,Massachusetts,Northampton,5
+2026-11-29,MA,Massachusetts,Quincy,5
+2026-11-29,MA,Massachusetts,Swampscott,5
+2026-11-29,MA,Massachusetts,Woburn,5
+2026-11-29,MA,Massachusetts,Gloucester,4
+2026-11-29,MA,Massachusetts,Reading,4
+2026-11-29,MA,Massachusetts,Weston,4
+2026-11-29,MA,Massachusetts,Beverly,3
+2026-11-29,MA,Massachusetts,Burlington,3
+2026-11-29,MA,Massachusetts,Hyannis,3
+2026-11-29,MA,Massachusetts,Lexington,3
+2026-11-29,MA,Massachusetts,Mansfield,3
+2026-11-29,MA,Massachusetts,North Reading,3
+2026-11-29,MA,Massachusetts,Plymouth,3
+2026-11-29,MA,Massachusetts,Swansea,3
+2026-11-29,MA,Massachusetts,Other cities and towns,78
+2026-11-29,MD,Maryland,Rockville,36
+2026-11-29,MD,Maryland,Baltimore,32
+2026-11-29,MD,Maryland,Annapolis,29
+2026-11-29,MD,Maryland,Bethesda,23
+2026-11-29,MD,Maryland,Columbia,21
+2026-11-29,MD,Maryland,Chevy Chase,19
+2026-11-29,MD,Maryland,Cockeysville,13
+2026-11-29,MD,Maryland,Lutherville,10
+2026-11-29,MD,Maryland,Bel Air,9
+2026-11-29,MD,Maryland,Frederick,8
+2026-11-29,MD,Maryland,Oakland,8
+2026-11-29,MD,Maryland,North Bethesda,7
+2026-11-29,MD,Maryland,Owings Mills,7
+2026-11-29,MD,Maryland,Towson,7
+2026-11-29,MD,Maryland,Catonsville,6
+2026-11-29,MD,Maryland,Severna Park,6
+2026-11-29,MD,Maryland,Gaithersburg,5
+2026-11-29,MD,Maryland,Olney,5
+2026-11-29,MD,Maryland,Ellicott City,4
+2026-11-29,MD,Maryland,Glenn Dale,4
+2026-11-29,MD,Maryland,La Plata,4
+2026-11-29,MD,Maryland,Salisbury,4
+2026-11-29,MD,Maryland,Silver Spring,4
+2026-11-29,MD,Maryland,Bowie,3
+2026-11-29,MD,Maryland,Edgewater,3
+2026-11-29,MD,Maryland,Hunt Valley,3
+2026-11-29,MD,Maryland,Laurel,3
+2026-11-29,MD,Maryland,Lutherville-Timonium,3
+2026-11-29,MD,Maryland,Ocean Pines,3
+2026-11-29,MD,Maryland,Potomac,3
+2026-11-29,MD,Maryland,Timonium,3
+2026-11-29,MD,Maryland,Other cities and towns,51
+2026-11-29,ME,Maine,Portland,9
+2026-11-29,ME,Maine,Falmouth,8
+2026-11-29,ME,Maine,South Portland,8
+2026-11-29,ME,Maine,Bangor,6
+2026-11-29,ME,Maine,Scarborough,6
+2026-11-29,ME,Maine,York,5
+2026-11-29,ME,Maine,Westbrook,4
+2026-11-29,ME,Maine,Freeport,3
+2026-11-29,ME,Maine,Kennebunk,3
+2026-11-29,ME,Maine,Rockport,3
+2026-11-29,ME,Maine,Yarmouth,3
+2026-11-29,ME,Maine,Other cities and towns,26
+2026-11-29,MI,Michigan,Grand Rapids,78
+2026-11-29,MI,Michigan,Ann Arbor,22
+2026-11-29,MI,Michigan,Flint,17
+2026-11-29,MI,Michigan,Lansing,17
+2026-11-29,MI,Michigan,Troy,17
+2026-11-29,MI,Michigan,Auburn Hills,16
+2026-11-29,MI,Michigan,Traverse City,13
+2026-11-29,MI,Michigan,Brighton,12
+2026-11-29,MI,Michigan,Bloomfield Hills,10
+2026-11-29,MI,Michigan,Port Huron,9
+2026-11-29,MI,Michigan,Petoskey,8
+2026-11-29,MI,Michigan,Farmington Hills,7
+2026-11-29,MI,Michigan,Okemos,7
+2026-11-29,MI,Michigan,Southfield,7
+2026-11-29,MI,Michigan,St. Joseph,7
+2026-11-29,MI,Michigan,Holland,6
+2026-11-29,MI,Michigan,Livonia,6
+2026-11-29,MI,Michigan,Novi,6
+2026-11-29,MI,Michigan,Rochester Hills,6
+2026-11-29,MI,Michigan,Dearborn,5
+2026-11-29,MI,Michigan,Northville,5
+2026-11-29,MI,Michigan,Royal Oak,5
+2026-11-29,MI,Michigan,Detroit,4
+2026-11-29,MI,Michigan,East Lansing,4
+2026-11-29,MI,Michigan,Grand Blanc,4
+2026-11-29,MI,Michigan,Marshall,4
+2026-11-29,MI,Michigan,Pontiac,4
+2026-11-29,MI,Michigan,Shelby Township,4
+2026-11-29,MI,Michigan,Bingham Farms,3
+2026-11-29,MI,Michigan,Grand Haven,3
+2026-11-29,MI,Michigan,Midland,3
+2026-11-29,MI,Michigan,Muskegon,3
+2026-11-29,MI,Michigan,Rochester,3
+2026-11-29,MI,Michigan,Warren,3
+2026-11-29,MI,Michigan,Wyoming,3
+2026-11-29,MI,Michigan,Other cities and towns,73
+2026-11-29,MN,Minnesota,Edina,42
+2026-11-29,MN,Minnesota,Minneapolis,24
+2026-11-29,MN,Minnesota,Roseville,15
+2026-11-29,MN,Minnesota,Saint Paul,13
+2026-11-29,MN,Minnesota,Woodbury,11
+2026-11-29,MN,Minnesota,Buffalo,10
+2026-11-29,MN,Minnesota,Monticello,10
+2026-11-29,MN,Minnesota,Plymouth,9
+2026-11-29,MN,Minnesota,White Bear Lake,8
+2026-11-29,MN,Minnesota,Minnetonka,7
+2026-11-29,MN,Minnesota,Robbinsdale,7
+2026-11-29,MN,Minnesota,Rochester,7
+2026-11-29,MN,Minnesota,Moose Lake,6
+2026-11-29,MN,Minnesota,St. Louis Park,6
+2026-11-29,MN,Minnesota,Fairmont,5
+2026-11-29,MN,Minnesota,Maple Grove,5
+2026-11-29,MN,Minnesota,Duluth,4
+2026-11-29,MN,Minnesota,Crosslake,3
+2026-11-29,MN,Minnesota,Crystal,3
+2026-11-29,MN,Minnesota,Elk River,3
+2026-11-29,MN,Minnesota,St. Cloud,3
+2026-11-29,MN,Minnesota,Other cities and towns,39
+2026-11-29,MO,Missouri,St. Louis,58
+2026-11-29,MO,Missouri,Kansas City,34
+2026-11-29,MO,Missouri,Lee's Summit,32
+2026-11-29,MO,Missouri,Springfield,31
+2026-11-29,MO,Missouri,Creve Coeur,18
+2026-11-29,MO,Missouri,Columbia,17
+2026-11-29,MO,Missouri,Chesterfield,11
+2026-11-29,MO,Missouri,Ladue,10
+2026-11-29,MO,Missouri,Cape Girardeau,7
+2026-11-29,MO,Missouri,O'Fallon,6
+2026-11-29,MO,Missouri,Ozark,6
+2026-11-29,MO,Missouri,Bridgeton,5
+2026-11-29,MO,Missouri,Jefferson City,5
+2026-11-29,MO,Missouri,Kirkwood,5
+2026-11-29,MO,Missouri,St. Peters,5
+2026-11-29,MO,Missouri,Ballwin,4
+2026-11-29,MO,Missouri,Nixa,4
+2026-11-29,MO,Missouri,Saint Joseph,4
+2026-11-29,MO,Missouri,Blue Springs,3
+2026-11-29,MO,Missouri,Harrisonville,3
+2026-11-29,MO,Missouri,Liberty,3
+2026-11-29,MO,Missouri,Poplar Bluff,3
+2026-11-29,MO,Missouri,Riverside,3
+2026-11-29,MO,Missouri,Other cities and towns,39
+2026-11-29,MS,Mississippi,Flowood,15
+2026-11-29,MS,Mississippi,Jackson,11
+2026-11-29,MS,Mississippi,Madison,8
+2026-11-29,MS,Mississippi,Ridgeland,6
+2026-11-29,MS,Mississippi,Biloxi,4
+2026-11-29,MS,Mississippi,Southaven,4
+2026-11-29,MS,Mississippi,Brookhaven,3
+2026-11-29,MS,Mississippi,Gulfport,3
+2026-11-29,MS,Mississippi,Hattiesburg,3
+2026-11-29,MS,Mississippi,Petal,3
+2026-11-29,MS,Mississippi,Other cities and towns,17
+2026-11-29,MT,Montana,Missoula,13
+2026-11-29,MT,Montana,Bozeman,10
+2026-11-29,MT,Montana,Billings,9
+2026-11-29,MT,Montana,Kalispell,6
+2026-11-29,MT,Montana,Great Falls,4
+2026-11-29,MT,Montana,Whitefish,4
+2026-11-29,MT,Montana,Butte,3
+2026-11-29,MT,Montana,Other cities and towns,15
+2026-11-29,NC,North Carolina,Charlotte,142
+2026-11-29,NC,North Carolina,Raleigh,63
+2026-11-29,NC,North Carolina,Asheville,61
+2026-11-29,NC,North Carolina,Durham,22
+2026-11-29,NC,North Carolina,Huntersville,19
+2026-11-29,NC,North Carolina,Wilmington,17
+2026-11-29,NC,North Carolina,Cary,16
+2026-11-29,NC,North Carolina,Chapel Hill,14
+2026-11-29,NC,North Carolina,Apex,12
+2026-11-29,NC,North Carolina,Rocky Mount,12
+2026-11-29,NC,North Carolina,Fayetteville,9
+2026-11-29,NC,North Carolina,Holly Springs,9
+2026-11-29,NC,North Carolina,Matthews,9
+2026-11-29,NC,North Carolina,Winston Salem,9
+2026-11-29,NC,North Carolina,Greensboro,7
+2026-11-29,NC,North Carolina,Lincolnton,7
+2026-11-29,NC,North Carolina,Greenville,6
+2026-11-29,NC,North Carolina,Cornelius,5
+2026-11-29,NC,North Carolina,Hickory,5
+2026-11-29,NC,North Carolina,Wilson,5
+2026-11-29,NC,North Carolina,Belmont,4
+2026-11-29,NC,North Carolina,Hendersonville,4
+2026-11-29,NC,North Carolina,North Wilkesboro,4
+2026-11-29,NC,North Carolina,Shelby,4
+2026-11-29,NC,North Carolina,Beaufort,3
+2026-11-29,NC,North Carolina,Carrboro,3
+2026-11-29,NC,North Carolina,Carthage,3
+2026-11-29,NC,North Carolina,Elizabeth City,3
+2026-11-29,NC,North Carolina,Fuquay Varina,3
+2026-11-29,NC,North Carolina,Garner,3
+2026-11-29,NC,North Carolina,Gastonia,3
+2026-11-29,NC,North Carolina,High Point,3
+2026-11-29,NC,North Carolina,Leland,3
+2026-11-29,NC,North Carolina,Mooresville,3
+2026-11-29,NC,North Carolina,Morehead City,3
+2026-11-29,NC,North Carolina,Other cities and towns,64
+2026-11-29,ND,North Dakota,Fargo,8
+2026-11-29,ND,North Dakota,West Fargo,4
+2026-11-29,ND,North Dakota,Bismarck,3
+2026-11-29,ND,North Dakota,Other cities and towns,5
+2026-11-29,NE,Nebraska,Omaha,43
+2026-11-29,NE,Nebraska,Lincoln,11
+2026-11-29,NE,Nebraska,Grand Island,5
+2026-11-29,NE,Nebraska,Kearney,5
+2026-11-29,NE,Nebraska,Bellevue,4
+2026-11-29,NE,Nebraska,South Sioux City,4
+2026-11-29,NE,Nebraska,La Vista,3
+2026-11-29,NE,Nebraska,Seward,3
+2026-11-29,NE,Nebraska,Other cities and towns,17
+2026-11-29,NH,New Hampshire,Bedford,10
+2026-11-29,NH,New Hampshire,Portsmouth,9
+2026-11-29,NH,New Hampshire,Concord,5
+2026-11-29,NH,New Hampshire,Manchester,4
+2026-11-29,NH,New Hampshire,Salem,4
+2026-11-29,NH,New Hampshire,Lebanon,3
+2026-11-29,NH,New Hampshire,Londonderry,3
+2026-11-29,NH,New Hampshire,Nashua,3
+2026-11-29,NH,New Hampshire,Peterborough,3
+2026-11-29,NH,New Hampshire,Stratham,3
+2026-11-29,NH,New Hampshire,Other cities and towns,26
+2026-11-29,NJ,New Jersey,Atlantic City,31
+2026-11-29,NJ,New Jersey,Basking Ridge,16
+2026-11-29,NJ,New Jersey,Princeton,13
+2026-11-29,NJ,New Jersey,Morristown,12
+2026-11-29,NJ,New Jersey,Verona,12
+2026-11-29,NJ,New Jersey,Westfield,10
+2026-11-29,NJ,New Jersey,Hasbrouck Heights,9
+2026-11-29,NJ,New Jersey,Eatontown,8
+2026-11-29,NJ,New Jersey,Jersey City,7
+2026-11-29,NJ,New Jersey,Livingston,7
+2026-11-29,NJ,New Jersey,Voorhees,6
+2026-11-29,NJ,New Jersey,East Brunswick,5
+2026-11-29,NJ,New Jersey,Edison,5
+2026-11-29,NJ,New Jersey,Millburn,5
+2026-11-29,NJ,New Jersey,Montclair,5
+2026-11-29,NJ,New Jersey,Teaneck,5
+2026-11-29,NJ,New Jersey,Toms River,5
+2026-11-29,NJ,New Jersey,Cranford,4
+2026-11-29,NJ,New Jersey,Fort Lee,4
+2026-11-29,NJ,New Jersey,Hackensack,4
+2026-11-29,NJ,New Jersey,Marlton,4
+2026-11-29,NJ,New Jersey,Pennington,4
+2026-11-29,NJ,New Jersey,Saddle River,4
+2026-11-29,NJ,New Jersey,Shrewsbury,4
+2026-11-29,NJ,New Jersey,Tinton Falls,4
+2026-11-29,NJ,New Jersey,Wayne,4
+2026-11-29,NJ,New Jersey,Bernards,3
+2026-11-29,NJ,New Jersey,Clifton,3
+2026-11-29,NJ,New Jersey,Clinton,3
+2026-11-29,NJ,New Jersey,Edgewater,3
+2026-11-29,NJ,New Jersey,Glen Ridge,3
+2026-11-29,NJ,New Jersey,Haddonfield,3
+2026-11-29,NJ,New Jersey,Hazlet,3
+2026-11-29,NJ,New Jersey,Mount Laurel,3
+2026-11-29,NJ,New Jersey,Oradell,3
+2026-11-29,NJ,New Jersey,Somerset,3
+2026-11-29,NJ,New Jersey,West New York,3
+2026-11-29,NJ,New Jersey,West Orange,3
+2026-11-29,NJ,New Jersey,Other cities and towns,130
+2026-11-29,NM,New Mexico,Albuquerque,43
+2026-11-29,NM,New Mexico,Santa Fe,32
+2026-11-29,NM,New Mexico,Farmington,14
+2026-11-29,NM,New Mexico,Las Cruces,9
+2026-11-29,NM,New Mexico,Other cities and towns,12
+2026-11-29,NV,Nevada,Las Vegas,134
+2026-11-29,NV,Nevada,Reno,38
+2026-11-29,NV,Nevada,Henderson,35
+2026-11-29,NV,Nevada,Carson City,13
+2026-11-29,NV,Nevada,North Las Vegas,12
+2026-11-29,NV,Nevada,Other cities and towns,5
+2026-11-29,NY,New York,New York,515
+2026-11-29,NY,New York,Brooklyn,60
+2026-11-29,NY,New York,Albany,45
+2026-11-29,NY,New York,White Plains,17
+2026-11-29,NY,New York,Rochester,15
+2026-11-29,NY,New York,Commack,14
+2026-11-29,NY,New York,Great Neck,10
+2026-11-29,NY,New York,Syosset,10
+2026-11-29,NY,New York,Buffalo,9
+2026-11-29,NY,New York,Garden City,9
+2026-11-29,NY,New York,Purchase,8
+2026-11-29,NY,New York,Huntington,7
+2026-11-29,NY,New York,Mineola,7
+2026-11-29,NY,New York,Syracuse,7
+2026-11-29,NY,New York,Latham,6
+2026-11-29,NY,New York,North Syracuse,6
+2026-11-29,NY,New York,Pittsford,6
+2026-11-29,NY,New York,Rockville Centre,6
+2026-11-29,NY,New York,Smithtown,6
+2026-11-29,NY,New York,Staten Island,6
+2026-11-29,NY,New York,Dobbs Ferry,5
+2026-11-29,NY,New York,Lake Success,5
+2026-11-29,NY,New York,Manhasset,5
+2026-11-29,NY,New York,Melville,5
+2026-11-29,NY,New York,Mount Kisco,5
+2026-11-29,NY,New York,Bronx,4
+2026-11-29,NY,New York,Scarsdale,4
+2026-11-29,NY,New York,Valley Stream,4
+2026-11-29,NY,New York,Armonk,3
+2026-11-29,NY,New York,Bronxville,3
+2026-11-29,NY,New York,Ellicottville,3
+2026-11-29,NY,New York,Hartsdale,3
+2026-11-29,NY,New York,Lewiston,3
+2026-11-29,NY,New York,Newburgh,3
+2026-11-29,NY,New York,Saratoga Springs,3
+2026-11-29,NY,New York,Southampton,3
+2026-11-29,NY,New York,Victor,3
+2026-11-29,NY,New York,Watertown,3
+2026-11-29,NY,New York,West Seneca,3
+2026-11-29,NY,New York,Other cities and towns,134
+2026-11-29,OH,Ohio,Cincinnati,53
+2026-11-29,OH,Ohio,Columbus,25
+2026-11-29,OH,Ohio,Upper Arlington,17
+2026-11-29,OH,Ohio,Beachwood,15
+2026-11-29,OH,Ohio,Westerville,15
+2026-11-29,OH,Ohio,Dublin,14
+2026-11-29,OH,Ohio,Mason,14
+2026-11-29,OH,Ohio,Dayton,13
+2026-11-29,OH,Ohio,Cleveland,12
+2026-11-29,OH,Ohio,Medina,12
+2026-11-29,OH,Ohio,Avon,11
+2026-11-29,OH,Ohio,Youngstown,10
+2026-11-29,OH,Ohio,Toledo,9
+2026-11-29,OH,Ohio,Broadview Heights,7
+2026-11-29,OH,Ohio,New Albany,7
+2026-11-29,OH,Ohio,Sylvania,7
+2026-11-29,OH,Ohio,Beavercreek,6
+2026-11-29,OH,Ohio,Akron,5
+2026-11-29,OH,Ohio,Centerville,5
+2026-11-29,OH,Ohio,Fairlawn,5
+2026-11-29,OH,Ohio,West Chester,5
+2026-11-29,OH,Ohio,Bellefontaine,4
+2026-11-29,OH,Ohio,Mariemont,4
+2026-11-29,OH,Ohio,Perrysburg,4
+2026-11-29,OH,Ohio,Springboro,4
+2026-11-29,OH,Ohio,Worthington,4
+2026-11-29,OH,Ohio,Canton,3
+2026-11-29,OH,Ohio,Gahanna,3
+2026-11-29,OH,Ohio,Hamilton,3
+2026-11-29,OH,Ohio,Hilliard,3
+2026-11-29,OH,Ohio,Hudson,3
+2026-11-29,OH,Ohio,Mentor,3
+2026-11-29,OH,Ohio,Uniontown,3
+2026-11-29,OH,Ohio,Other cities and towns,90
+2026-11-29,OK,Oklahoma,Tulsa,56
+2026-11-29,OK,Oklahoma,Oklahoma City,55
+2026-11-29,OK,Oklahoma,Edmond,24
+2026-11-29,OK,Oklahoma,Norman,15
+2026-11-29,OK,Oklahoma,Weatherford,11
+2026-11-29,OK,Oklahoma,Bartlesville,10
+2026-11-29,OK,Oklahoma,Yukon,10
+2026-11-29,OK,Oklahoma,Enid,8
+2026-11-29,OK,Oklahoma,Broken Arrow,5
+2026-11-29,OK,Oklahoma,Muskogee,5
+2026-11-29,OK,Oklahoma,Owasso,5
+2026-11-29,OK,Oklahoma,Stillwater,4
+2026-11-29,OK,Oklahoma,Warr Acres,4
+2026-11-29,OK,Oklahoma,Ardmore,3
+2026-11-29,OK,Oklahoma,Lawton,3
+2026-11-29,OK,Oklahoma,Moore,3
+2026-11-29,OK,Oklahoma,Other cities and towns,23
+2026-11-29,OR,Oregon,Portland,78
+2026-11-29,OR,Oregon,Eugene,38
+2026-11-29,OR,Oregon,Bend,25
+2026-11-29,OR,Oregon,Salem,22
+2026-11-29,OR,Oregon,Medford,11
+2026-11-29,OR,Oregon,Tigard,11
+2026-11-29,OR,Oregon,Tualatin,7
+2026-11-29,OR,Oregon,Happy Valley,4
+2026-11-29,OR,Oregon,Hood River,4
+2026-11-29,OR,Oregon,Klamath Falls,4
+2026-11-29,OR,Oregon,Lake Oswego,4
+2026-11-29,OR,Oregon,Milwaukie,4
+2026-11-29,OR,Oregon,Ashland,3
+2026-11-29,OR,Oregon,Beaverton,3
+2026-11-29,OR,Oregon,Silverton,3
+2026-11-29,OR,Oregon,Other cities and towns,23
+2026-11-29,PA,Pennsylvania,Philadelphia,64
+2026-11-29,PA,Pennsylvania,Pittsburgh,24
+2026-11-29,PA,Pennsylvania,Bryn Mawr,18
+2026-11-29,PA,Pennsylvania,Wayne,17
+2026-11-29,PA,Pennsylvania,Lancaster,13
+2026-11-29,PA,Pennsylvania,Paoli,12
+2026-11-29,PA,Pennsylvania,Allentown,10
+2026-11-29,PA,Pennsylvania,Altoona,10
+2026-11-29,PA,Pennsylvania,Flourtown,9
+2026-11-29,PA,Pennsylvania,Erie,7
+2026-11-29,PA,Pennsylvania,King of Prussia,7
+2026-11-29,PA,Pennsylvania,Haverford,6
+2026-11-29,PA,Pennsylvania,Kennett Square,6
+2026-11-29,PA,Pennsylvania,Mechanicsburg,6
+2026-11-29,PA,Pennsylvania,Wexford,6
+2026-11-29,PA,Pennsylvania,York,6
+2026-11-29,PA,Pennsylvania,Allison Park,5
+2026-11-29,PA,Pennsylvania,Blue Bell,5
+2026-11-29,PA,Pennsylvania,Exton,5
+2026-11-29,PA,Pennsylvania,Harrisburg,5
+2026-11-29,PA,Pennsylvania,Johnstown,5
+2026-11-29,PA,Pennsylvania,Narberth,5
+2026-11-29,PA,Pennsylvania,Ronks,5
+2026-11-29,PA,Pennsylvania,Williamsport,5
+2026-11-29,PA,Pennsylvania,Beaver,4
+2026-11-29,PA,Pennsylvania,Bethlehem,4
+2026-11-29,PA,Pennsylvania,Chesterbrook,4
+2026-11-29,PA,Pennsylvania,Doylestown,4
+2026-11-29,PA,Pennsylvania,Hershey,4
+2026-11-29,PA,Pennsylvania,Lewisburg,4
+2026-11-29,PA,Pennsylvania,Wynnewood,4
+2026-11-29,PA,Pennsylvania,Wyomissing,4
+2026-11-29,PA,Pennsylvania,Aspinwall,3
+2026-11-29,PA,Pennsylvania,Bala Cynwyd,3
+2026-11-29,PA,Pennsylvania,Camp Hill,3
+2026-11-29,PA,Pennsylvania,Elizabethtown,3
+2026-11-29,PA,Pennsylvania,Glen Mills,3
+2026-11-29,PA,Pennsylvania,Horsham,3
+2026-11-29,PA,Pennsylvania,Langhorne,3
+2026-11-29,PA,Pennsylvania,Lemoyne,3
+2026-11-29,PA,Pennsylvania,Malvern,3
+2026-11-29,PA,Pennsylvania,McMurray,3
+2026-11-29,PA,Pennsylvania,Sugarloaf,3
+2026-11-29,PA,Pennsylvania,Warrington,3
+2026-11-29,PA,Pennsylvania,Washington Crossing,3
+2026-11-29,PA,Pennsylvania,Other cities and towns,104
+2026-11-29,PR,Puerto Rico,San Juan,18
+2026-11-29,PR,Puerto Rico,Other cities and towns,4
+2026-11-29,RI,Rhode Island,Cumberland,29
+2026-11-29,RI,Rhode Island,East Greenwich,13
+2026-11-29,RI,Rhode Island,Providence,12
+2026-11-29,RI,Rhode Island,Warwick,8
+2026-11-29,RI,Rhode Island,Cranston,4
+2026-11-29,RI,Rhode Island,Wakefield,4
+2026-11-29,RI,Rhode Island,East Providence,3
+2026-11-29,RI,Rhode Island,West Warwick,3
+2026-11-29,RI,Rhode Island,Other cities and towns,8
+2026-11-29,SC,South Carolina,Charleston,32
+2026-11-29,SC,South Carolina,Mount Pleasant,26
+2026-11-29,SC,South Carolina,Greenville,21
+2026-11-29,SC,South Carolina,Bluffton,16
+2026-11-29,SC,South Carolina,Fort Mill,16
+2026-11-29,SC,South Carolina,Columbia,13
+2026-11-29,SC,South Carolina,Spartanburg,12
+2026-11-29,SC,South Carolina,Hilton Head Island,11
+2026-11-29,SC,South Carolina,Summerville,10
+2026-11-29,SC,South Carolina,Rock Hill,7
+2026-11-29,SC,South Carolina,Anderson,6
+2026-11-29,SC,South Carolina,Easley,6
+2026-11-29,SC,South Carolina,Greer,6
+2026-11-29,SC,South Carolina,Johns Island,6
+2026-11-29,SC,South Carolina,Lexington,6
+2026-11-29,SC,South Carolina,Myrtle Beach,5
+2026-11-29,SC,South Carolina,Florence,4
+2026-11-29,SC,South Carolina,North Charleston,4
+2026-11-29,SC,South Carolina,Sumter,4
+2026-11-29,SC,South Carolina,West Columbia,4
+2026-11-29,SC,South Carolina,Other cities and towns,37
+2026-11-29,SD,South Dakota,Sioux Falls,13
+2026-11-29,SD,South Dakota,North Sioux City,4
+2026-11-29,SD,South Dakota,Rapid City,4
+2026-11-29,SD,South Dakota,Other cities and towns,8
+2026-11-29,TN,Tennessee,Nashville,56
+2026-11-29,TN,Tennessee,Memphis,49
+2026-11-29,TN,Tennessee,Chattanooga,45
+2026-11-29,TN,Tennessee,Knoxville,42
+2026-11-29,TN,Tennessee,Franklin,36
+2026-11-29,TN,Tennessee,Brentwood,25
+2026-11-29,TN,Tennessee,Clarksville,18
+2026-11-29,TN,Tennessee,Johnson City,17
+2026-11-29,TN,Tennessee,Germantown,14
+2026-11-29,TN,Tennessee,Jackson,13
+2026-11-29,TN,Tennessee,Murfreesboro,13
+2026-11-29,TN,Tennessee,Spring Hill,13
+2026-11-29,TN,Tennessee,Maryville,10
+2026-11-29,TN,Tennessee,Cleveland,8
+2026-11-29,TN,Tennessee,Lebanon,8
+2026-11-29,TN,Tennessee,Oak Ridge,8
+2026-11-29,TN,Tennessee,Mt. Juliet,6
+2026-11-29,TN,Tennessee,Bristol,5
+2026-11-29,TN,Tennessee,Hendersonville,5
+2026-11-29,TN,Tennessee,Collierville,4
+2026-11-29,TN,Tennessee,Smyrna,4
+2026-11-29,TN,Tennessee,Gallatin,3
+2026-11-29,TN,Tennessee,Jonesborough,3
+2026-11-29,TN,Tennessee,Millington,3
+2026-11-29,TN,Tennessee,Rogersville,3
+2026-11-29,TN,Tennessee,Other cities and towns,45
+2026-11-29,TX,Texas,Houston,189
+2026-11-29,TX,Texas,Dallas,176
+2026-11-29,TX,Texas,Austin,171
+2026-11-29,TX,Texas,San Antonio,168
+2026-11-29,TX,Texas,Fort Worth,56
+2026-11-29,TX,Texas,Allen,40
+2026-11-29,TX,Texas,El Paso,33
+2026-11-29,TX,Texas,Katy,33
+2026-11-29,TX,Texas,Arlington,32
+2026-11-29,TX,Texas,Plano,32
+2026-11-29,TX,Texas,Frisco,29
+2026-11-29,TX,Texas,Southlake,29
+2026-11-29,TX,Texas,Bellaire,26
+2026-11-29,TX,Texas,McKinney,23
+2026-11-29,TX,Texas,Sugar Land,23
+2026-11-29,TX,Texas,Corpus Christi,22
+2026-11-29,TX,Texas,The Woodlands,22
+2026-11-29,TX,Texas,Highland Village,20
+2026-11-29,TX,Texas,Georgetown,19
+2026-11-29,TX,Texas,Lubbock,19
+2026-11-29,TX,Texas,Rockwall,19
+2026-11-29,TX,Texas,New Braunfels,18
+2026-11-29,TX,Texas,Conroe,17
+2026-11-29,TX,Texas,Coppell,17
+2026-11-29,TX,Texas,Tyler,17
+2026-11-29,TX,Texas,Flower Mound,15
+2026-11-29,TX,Texas,McAllen,15
+2026-11-29,TX,Texas,Midland,13
+2026-11-29,TX,Texas,Waco,13
+2026-11-29,TX,Texas,Webster,13
+2026-11-29,TX,Texas,Addison,12
+2026-11-29,TX,Texas,Cedar Park,12
+2026-11-29,TX,Texas,Beaumont,11
+2026-11-29,TX,Texas,Irving,11
+2026-11-29,TX,Texas,Abilene,10
+2026-11-29,TX,Texas,Amarillo,10
+2026-11-29,TX,Texas,Boerne,10
+2026-11-29,TX,Texas,Spring,10
+2026-11-29,TX,Texas,Stafford,9
+2026-11-29,TX,Texas,Argyle,8
+2026-11-29,TX,Texas,Bastrop,8
+2026-11-29,TX,Texas,Brownsville,8
+2026-11-29,TX,Texas,Carrollton,8
+2026-11-29,TX,Texas,Cypress,8
+2026-11-29,TX,Texas,Denton,8
+2026-11-29,TX,Texas,Garland,8
+2026-11-29,TX,Texas,Grapevine,8
+2026-11-29,TX,Texas,Mansfield,8
+2026-11-29,TX,Texas,Pearland,8
+2026-11-29,TX,Texas,Round Rock,8
+2026-11-29,TX,Texas,Weatherford,8
+2026-11-29,TX,Texas,Bryan,7
+2026-11-29,TX,Texas,Granbury,7
+2026-11-29,TX,Texas,Harlingen,7
+2026-11-29,TX,Texas,Keller,7
+2026-11-29,TX,Texas,Paris,7
+2026-11-29,TX,Texas,Humble,6
+2026-11-29,TX,Texas,Laredo,6
+2026-11-29,TX,Texas,Nacogdoches,6
+2026-11-29,TX,Texas,Tomball,6
+2026-11-29,TX,Texas,Burleson,5
+2026-11-29,TX,Texas,Colleyville,5
+2026-11-29,TX,Texas,Kilgore,5
+2026-11-29,TX,Texas,Lakeway,5
+2026-11-29,TX,Texas,Longview,5
+2026-11-29,TX,Texas,Lufkin,5
+2026-11-29,TX,Texas,Bedford,4
+2026-11-29,TX,Texas,Friendswood,4
+2026-11-29,TX,Texas,Galveston,4
+2026-11-29,TX,Texas,Kingwood,4
+2026-11-29,TX,Texas,Live Oak,4
+2026-11-29,TX,Texas,Missouri City,4
+2026-11-29,TX,Texas,Port Neches,4
+2026-11-29,TX,Texas,Prosper,4
+2026-11-29,TX,Texas,Richardson,4
+2026-11-29,TX,Texas,San Angelo,4
+2026-11-29,TX,Texas,Sherman,4
+2026-11-29,TX,Texas,Temple,4
+2026-11-29,TX,Texas,Wichita Falls,4
+2026-11-29,TX,Texas,DeSoto,3
+2026-11-29,TX,Texas,Denison,3
+2026-11-29,TX,Texas,Edinburg,3
+2026-11-29,TX,Texas,Euless,3
+2026-11-29,TX,Texas,Fredericksburg,3
+2026-11-29,TX,Texas,Greenville,3
+2026-11-29,TX,Texas,Huntsville,3
+2026-11-29,TX,Texas,Kerrville,3
+2026-11-29,TX,Texas,Lake Jackson,3
+2026-11-29,TX,Texas,Magnolia,3
+2026-11-29,TX,Texas,Mesquite,3
+2026-11-29,TX,Texas,Mineral Wells,3
+2026-11-29,TX,Texas,Montgomery,3
+2026-11-29,TX,Texas,Pharr,3
+2026-11-29,TX,Texas,Richmond,3
+2026-11-29,TX,Texas,Rollingwood,3
+2026-11-29,TX,Texas,Sunnyvale,3
+2026-11-29,TX,Texas,Taylor,3
+2026-11-29,TX,Texas,Other cities and towns,130
+2026-11-29,UT,Utah,St. George,34
+2026-11-29,UT,Utah,Salt Lake City,31
+2026-11-29,UT,Utah,Murray,17
+2026-11-29,UT,Utah,Riverton,16
+2026-11-29,UT,Utah,Provo,8
+2026-11-29,UT,Utah,Draper,7
+2026-11-29,UT,Utah,Ogden,7
+2026-11-29,UT,Utah,Orem,7
+2026-11-29,UT,Utah,Park City,7
+2026-11-29,UT,Utah,Lehi,6
+2026-11-29,UT,Utah,Sandy,6
+2026-11-29,UT,Utah,Kaysville,5
+2026-11-29,UT,Utah,South Jordan,5
+2026-11-29,UT,Utah,Cedar City,4
+2026-11-29,UT,Utah,Cottonwood Heights,4
+2026-11-29,UT,Utah,Layton,4
+2026-11-29,UT,Utah,West Jordan,4
+2026-11-29,UT,Utah,Bountiful,3
+2026-11-29,UT,Utah,Clearfield,3
+2026-11-29,UT,Utah,Farmington,3
+2026-11-29,UT,Utah,Pleasant Grove,3
+2026-11-29,UT,Utah,South Ogden,3
+2026-11-29,UT,Utah,Other cities and towns,25
+2026-11-29,VA,Virginia,Richmond,59
+2026-11-29,VA,Virginia,Fairfax,48
+2026-11-29,VA,Virginia,Alexandria,42
+2026-11-29,VA,Virginia,Reston,38
+2026-11-29,VA,Virginia,Virginia Beach,35
+2026-11-29,VA,Virginia,Arlington,24
+2026-11-29,VA,Virginia,Midlothian,24
+2026-11-29,VA,Virginia,Norfolk,23
+2026-11-29,VA,Virginia,Abingdon,20
+2026-11-29,VA,Virginia,Chesapeake,20
+2026-11-29,VA,Virginia,Charlottesville,18
+2026-11-29,VA,Virginia,Vienna,18
+2026-11-29,VA,Virginia,Falls Church,15
+2026-11-29,VA,Virginia,Fredericksburg,13
+2026-11-29,VA,Virginia,Leesburg,13
+2026-11-29,VA,Virginia,McLean,12
+2026-11-29,VA,Virginia,Annandale,11
+2026-11-29,VA,Virginia,Forest,11
+2026-11-29,VA,Virginia,Newport News,11
+2026-11-29,VA,Virginia,Culpeper,10
+2026-11-29,VA,Virginia,Lansdowne,8
+2026-11-29,VA,Virginia,Roanoke,8
+2026-11-29,VA,Virginia,Winchester,8
+2026-11-29,VA,Virginia,Henrico,7
+2026-11-29,VA,Virginia,Glen Allen,6
+2026-11-29,VA,Virginia,Lynchburg,6
+2026-11-29,VA,Virginia,Springfield,6
+2026-11-29,VA,Virginia,Blacksburg,5
+2026-11-29,VA,Virginia,Manassas,5
+2026-11-29,VA,Virginia,Warrenton,5
+2026-11-29,VA,Virginia,Williamsburg,5
+2026-11-29,VA,Virginia,Gainesville,4
+2026-11-29,VA,Virginia,Salem,4
+2026-11-29,VA,Virginia,Cave Spring,3
+2026-11-29,VA,Virginia,Centreville,3
+2026-11-29,VA,Virginia,Chantilly,3
+2026-11-29,VA,Virginia,Gloucester Courthouse,3
+2026-11-29,VA,Virginia,Herndon,3
+2026-11-29,VA,Virginia,Short Pump,3
+2026-11-29,VA,Virginia,Stafford,3
+2026-11-29,VA,Virginia,Staunton,3
+2026-11-29,VA,Virginia,Suffolk,3
+2026-11-29,VA,Virginia,Other cities and towns,46
+2026-11-29,VI,Virgin Islands,Other cities and towns,1
+2026-11-29,VT,Vermont,Stowe,9
+2026-11-29,VT,Vermont,Burlington,8
+2026-11-29,VT,Vermont,Colchester,4
+2026-11-29,VT,Vermont,Middlebury,4
+2026-11-29,VT,Vermont,Rutland,4
+2026-11-29,VT,Vermont,Hinesburg,3
+2026-11-29,VT,Vermont,Montpelier,3
+2026-11-29,VT,Vermont,Shelburne,3
+2026-11-29,VT,Vermont,Other cities and towns,15
+2026-11-29,WA,Washington,Seattle,107
+2026-11-29,WA,Washington,Bellevue,84
+2026-11-29,WA,Washington,Spokane,44
+2026-11-29,WA,Washington,Vancouver,38
+2026-11-29,WA,Washington,Gig Harbor,28
+2026-11-29,WA,Washington,Tacoma,24
+2026-11-29,WA,Washington,Edmonds,13
+2026-11-29,WA,Washington,Camas,12
+2026-11-29,WA,Washington,Issaquah,12
+2026-11-29,WA,Washington,Kirkland,11
+2026-11-29,WA,Washington,Bainbridge Island,10
+2026-11-29,WA,Washington,Redmond,10
+2026-11-29,WA,Washington,Richland,10
+2026-11-29,WA,Washington,Olympia,9
+2026-11-29,WA,Washington,Spokane Valley,8
+2026-11-29,WA,Washington,Ellensburg,7
+2026-11-29,WA,Washington,Federal Way,7
+2026-11-29,WA,Washington,Lynnwood,7
+2026-11-29,WA,Washington,Renton,6
+2026-11-29,WA,Washington,Shoreline,6
+2026-11-29,WA,Washington,Bellingham,5
+2026-11-29,WA,Washington,Centralia,5
+2026-11-29,WA,Washington,Lacey,5
+2026-11-29,WA,Washington,Snoqualmie,5
+2026-11-29,WA,Washington,Yakima,5
+2026-11-29,WA,Washington,Bremerton,4
+2026-11-29,WA,Washington,East Wenatchee,4
+2026-11-29,WA,Washington,Kennewick,4
+2026-11-29,WA,Washington,Liberty Lake,4
+2026-11-29,WA,Washington,Poulsbo,4
+2026-11-29,WA,Washington,Sequim,4
+2026-11-29,WA,Washington,Arlington,3
+2026-11-29,WA,Washington,Langley,3
+2026-11-29,WA,Washington,Port Townsend,3
+2026-11-29,WA,Washington,Union Gap,3
+2026-11-29,WA,Washington,Other cities and towns,43
+2026-11-29,WI,Wisconsin,Eau Claire,32
+2026-11-29,WI,Wisconsin,Green Bay,17
+2026-11-29,WI,Wisconsin,Appleton,15
+2026-11-29,WI,Wisconsin,Brookfield,13
+2026-11-29,WI,Wisconsin,Chippewa Falls,12
+2026-11-29,WI,Wisconsin,Middleton,11
+2026-11-29,WI,Wisconsin,Madison,8
+2026-11-29,WI,Wisconsin,Mequon,8
+2026-11-29,WI,Wisconsin,Menomonee Falls,7
+2026-11-29,WI,Wisconsin,Cedarburg,6
+2026-11-29,WI,Wisconsin,Milwaukee,5
+2026-11-29,WI,Wisconsin,Wauwatosa,5
+2026-11-29,WI,Wisconsin,Menomonie,4
+2026-11-29,WI,Wisconsin,Oconomowoc,4
+2026-11-29,WI,Wisconsin,Waukesha,4
+2026-11-29,WI,Wisconsin,Darien,3
+2026-11-29,WI,Wisconsin,Delavan,3
+2026-11-29,WI,Wisconsin,Eagle River,3
+2026-11-29,WI,Wisconsin,River Falls,3
+2026-11-29,WI,Wisconsin,Other cities and towns,60
+2026-11-29,WV,West Virginia,Wheeling,5
+2026-11-29,WV,West Virginia,White Sulphur Springs,5
+2026-11-29,WV,West Virginia,Charleston,4
+2026-11-29,WV,West Virginia,Other cities and towns,14
+2026-11-29,WY,Wyoming,Casper,9
+2026-11-29,WY,Wyoming,Laramie,7
+2026-11-29,WY,Wyoming,Cheyenne,6
+2026-11-29,WY,Wyoming,Jackson,5
+2026-11-29,WY,Wyoming,Powell,4
+2026-11-29,WY,Wyoming,Riverton,4
+2026-11-29,WY,Wyoming,Sheridan,3
+2026-11-29,WY,Wyoming,Other cities and towns,8

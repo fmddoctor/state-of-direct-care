@@ -1,0 +1,16 @@
+as_of,metric,value
+2026-11-29,clinicians_tracked,18475
+2026-11-29,clinicians_direct_primary_care,3821
+2026-11-29,clinicians_concierge_and_cash_pay,14654
+2026-11-29,clinicians_model_not_determined,0
+2026-11-29,clinicians_in_unknown_state,0
+2026-11-29,practices,10457
+2026-11-29,clinicians_with_type_recorded,18475
+2026-11-29,type_physician,13480
+2026-11-29,type_nurse_practitioner,2925
+2026-11-29,type_physician_assistant,1354
+2026-11-29,type_other,716
+2026-11-29,clinicians_with_gender_recorded,15230
+2026-11-29,gender_female,8008
+2026-11-29,gender_male,7222
+2026-11-29,clinicians_with_telehealth_service_recorded,2905

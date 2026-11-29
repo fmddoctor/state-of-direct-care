@@ -1,0 +1,693 @@
+as_of,scope,specialty,clinicians
+2026-11-29,United States,Family Medicine,6528
+2026-11-29,United States,Internal Medicine,3143
+2026-11-29,United States,Obstetrics and Gynecology,1592
+2026-11-29,United States,Dermatology,1442
+2026-11-29,United States,Psychiatry,1242
+2026-11-29,United States,Integrative and Functional Medicine,692
+2026-11-29,United States,Orthopedics,685
+2026-11-29,United States,Pediatrics,518
+2026-11-29,United States,Plastic Surgery,499
+2026-11-29,United States,Ophthalmology,285
+2026-11-29,United States,Psychology and Counseling,274
+2026-11-29,United States,Aesthetic Medicine,272
+2026-11-29,United States,Urology,166
+2026-11-29,United States,Endocrinology,146
+2026-11-29,United States,Emergency Medicine,128
+2026-11-29,United States,Cardiology,124
+2026-11-29,United States,Obesity Medicine,89
+2026-11-29,United States,General Surgery,76
+2026-11-29,United States,Preventive Medicine,69
+2026-11-29,United States,Pain Medicine,58
+2026-11-29,United States,Physical Medicine and Rehabilitation,53
+2026-11-29,United States,"Ear, Nose and Throat (ENT)",43
+2026-11-29,United States,Sports Medicine,42
+2026-11-29,United States,Neurology,40
+2026-11-29,United States,Gastroenterology,36
+2026-11-29,United States,Rheumatology,34
+2026-11-29,United States,Geriatric Medicine,26
+2026-11-29,United States,Podiatry,26
+2026-11-29,United States,Cannabis Medicine,25
+2026-11-29,United States,Neurosurgery,23
+2026-11-29,United States,Anesthesiology,22
+2026-11-29,United States,Radiology,17
+2026-11-29,United States,Allergy and Immunology,15
+2026-11-29,United States,Sleep Medicine,12
+2026-11-29,United States,Hematology and Oncology,8
+2026-11-29,United States,Nephrology,8
+2026-11-29,United States,Pathology,8
+2026-11-29,United States,Pulmonology and Critical Care,5
+2026-11-29,United States,Infectious Disease,3
+2026-11-29,United States,Other specialties,1
+2026-11-29,Alaska,Integrative and Functional Medicine,7
+2026-11-29,Alaska,Dermatology,5
+2026-11-29,Alaska,Family Medicine,5
+2026-11-29,Alaska,Psychiatry,5
+2026-11-29,Alaska,Obstetrics and Gynecology,4
+2026-11-29,Alaska,Psychology and Counseling,3
+2026-11-29,Alaska,Other specialties,3
+2026-11-29,Alabama,Family Medicine,92
+2026-11-29,Alabama,Internal Medicine,38
+2026-11-29,Alabama,Psychiatry,22
+2026-11-29,Alabama,Obstetrics and Gynecology,19
+2026-11-29,Alabama,Psychology and Counseling,14
+2026-11-29,Alabama,Ophthalmology,11
+2026-11-29,Alabama,Dermatology,10
+2026-11-29,Alabama,Plastic Surgery,6
+2026-11-29,Alabama,Pediatrics,4
+2026-11-29,Alabama,Aesthetic Medicine,3
+2026-11-29,Alabama,Physical Medicine and Rehabilitation,3
+2026-11-29,Alabama,Preventive Medicine,3
+2026-11-29,Alabama,Other specialties,10
+2026-11-29,Arkansas,Family Medicine,34
+2026-11-29,Arkansas,Orthopedics,16
+2026-11-29,Arkansas,Internal Medicine,14
+2026-11-29,Arkansas,Psychiatry,6
+2026-11-29,Arkansas,Obstetrics and Gynecology,5
+2026-11-29,Arkansas,Plastic Surgery,5
+2026-11-29,Arkansas,Integrative and Functional Medicine,4
+2026-11-29,Arkansas,Aesthetic Medicine,3
+2026-11-29,Arkansas,Rheumatology,3
+2026-11-29,Arkansas,Other specialties,8
+2026-11-29,Arizona,Family Medicine,249
+2026-11-29,Arizona,Dermatology,84
+2026-11-29,Arizona,Internal Medicine,82
+2026-11-29,Arizona,Psychiatry,73
+2026-11-29,Arizona,Obstetrics and Gynecology,46
+2026-11-29,Arizona,Integrative and Functional Medicine,30
+2026-11-29,Arizona,Ophthalmology,23
+2026-11-29,Arizona,Plastic Surgery,18
+2026-11-29,Arizona,Psychology and Counseling,13
+2026-11-29,Arizona,Pediatrics,11
+2026-11-29,Arizona,Endocrinology,5
+2026-11-29,Arizona,Aesthetic Medicine,4
+2026-11-29,Arizona,Neurology,4
+2026-11-29,Arizona,Sports Medicine,4
+2026-11-29,Arizona,Other specialties,9
+2026-11-29,California,Family Medicine,613
+2026-11-29,California,Internal Medicine,379
+2026-11-29,California,Obstetrics and Gynecology,282
+2026-11-29,California,Dermatology,209
+2026-11-29,California,Psychiatry,142
+2026-11-29,California,Integrative and Functional Medicine,84
+2026-11-29,California,Pediatrics,75
+2026-11-29,California,Plastic Surgery,75
+2026-11-29,California,Psychology and Counseling,60
+2026-11-29,California,Orthopedics,50
+2026-11-29,California,Ophthalmology,44
+2026-11-29,California,Aesthetic Medicine,41
+2026-11-29,California,Urology,19
+2026-11-29,California,Cardiology,17
+2026-11-29,California,Emergency Medicine,14
+2026-11-29,California,Endocrinology,11
+2026-11-29,California,General Surgery,9
+2026-11-29,California,Geriatric Medicine,9
+2026-11-29,California,Neurology,6
+2026-11-29,California,Rheumatology,6
+2026-11-29,California,Anesthesiology,5
+2026-11-29,California,Gastroenterology,5
+2026-11-29,California,Preventive Medicine,5
+2026-11-29,California,Hematology and Oncology,3
+2026-11-29,California,Physical Medicine and Rehabilitation,3
+2026-11-29,California,Podiatry,3
+2026-11-29,California,Radiology,3
+2026-11-29,California,Sports Medicine,3
+2026-11-29,California,Other specialties,14
+2026-11-29,Colorado,Family Medicine,235
+2026-11-29,Colorado,Dermatology,62
+2026-11-29,Colorado,Internal Medicine,61
+2026-11-29,Colorado,Psychiatry,47
+2026-11-29,Colorado,Integrative and Functional Medicine,32
+2026-11-29,Colorado,Obstetrics and Gynecology,32
+2026-11-29,Colorado,Psychology and Counseling,15
+2026-11-29,Colorado,Pediatrics,13
+2026-11-29,Colorado,Plastic Surgery,12
+2026-11-29,Colorado,Orthopedics,11
+2026-11-29,Colorado,"Ear, Nose and Throat (ENT)",5
+2026-11-29,Colorado,Endocrinology,5
+2026-11-29,Colorado,General Surgery,5
+2026-11-29,Colorado,Aesthetic Medicine,4
+2026-11-29,Colorado,Neurosurgery,4
+2026-11-29,Colorado,Ophthalmology,4
+2026-11-29,Colorado,Emergency Medicine,3
+2026-11-29,Colorado,Podiatry,3
+2026-11-29,Colorado,Preventive Medicine,3
+2026-11-29,Colorado,Other specialties,5
+2026-11-29,Connecticut,Internal Medicine,58
+2026-11-29,Connecticut,Family Medicine,35
+2026-11-29,Connecticut,Obstetrics and Gynecology,23
+2026-11-29,Connecticut,Psychiatry,19
+2026-11-29,Connecticut,Dermatology,8
+2026-11-29,Connecticut,Aesthetic Medicine,6
+2026-11-29,Connecticut,Integrative and Functional Medicine,6
+2026-11-29,Connecticut,Plastic Surgery,5
+2026-11-29,Connecticut,Endocrinology,3
+2026-11-29,Connecticut,Ophthalmology,3
+2026-11-29,Connecticut,Pediatrics,3
+2026-11-29,Connecticut,Other specialties,3
+2026-11-29,District of Columbia,Family Medicine,46
+2026-11-29,District of Columbia,Internal Medicine,35
+2026-11-29,District of Columbia,Integrative and Functional Medicine,11
+2026-11-29,District of Columbia,Obstetrics and Gynecology,7
+2026-11-29,District of Columbia,Plastic Surgery,5
+2026-11-29,District of Columbia,Pediatrics,4
+2026-11-29,District of Columbia,Other specialties,8
+2026-11-29,Delaware,Family Medicine,42
+2026-11-29,Delaware,Internal Medicine,19
+2026-11-29,Delaware,Obstetrics and Gynecology,4
+2026-11-29,Delaware,Integrative and Functional Medicine,3
+2026-11-29,Delaware,Other specialties,7
+2026-11-29,Florida,Family Medicine,637
+2026-11-29,Florida,Internal Medicine,360
+2026-11-29,Florida,Dermatology,250
+2026-11-29,Florida,Psychiatry,139
+2026-11-29,Florida,Obstetrics and Gynecology,98
+2026-11-29,Florida,Pediatrics,89
+2026-11-29,Florida,Orthopedics,82
+2026-11-29,Florida,Plastic Surgery,49
+2026-11-29,Florida,Integrative and Functional Medicine,45
+2026-11-29,Florida,Cardiology,36
+2026-11-29,Florida,Aesthetic Medicine,22
+2026-11-29,Florida,Cannabis Medicine,22
+2026-11-29,Florida,Endocrinology,22
+2026-11-29,Florida,Urology,15
+2026-11-29,Florida,Obesity Medicine,12
+2026-11-29,Florida,Pain Medicine,11
+2026-11-29,Florida,Ophthalmology,10
+2026-11-29,Florida,General Surgery,9
+2026-11-29,Florida,Preventive Medicine,9
+2026-11-29,Florida,Psychology and Counseling,8
+2026-11-29,Florida,Rheumatology,8
+2026-11-29,Florida,Physical Medicine and Rehabilitation,6
+2026-11-29,Florida,Nephrology,5
+2026-11-29,Florida,Radiology,5
+2026-11-29,Florida,Sleep Medicine,5
+2026-11-29,Florida,Sports Medicine,5
+2026-11-29,Florida,Emergency Medicine,4
+2026-11-29,Florida,Neurosurgery,4
+2026-11-29,Florida,Podiatry,4
+2026-11-29,Florida,Allergy and Immunology,3
+2026-11-29,Florida,Gastroenterology,3
+2026-11-29,Florida,Neurology,3
+2026-11-29,Florida,Other specialties,6
+2026-11-29,Georgia,Family Medicine,222
+2026-11-29,Georgia,Internal Medicine,111
+2026-11-29,Georgia,Dermatology,74
+2026-11-29,Georgia,Obstetrics and Gynecology,42
+2026-11-29,Georgia,Psychiatry,32
+2026-11-29,Georgia,Plastic Surgery,20
+2026-11-29,Georgia,Integrative and Functional Medicine,16
+2026-11-29,Georgia,Orthopedics,13
+2026-11-29,Georgia,Pediatrics,13
+2026-11-29,Georgia,Aesthetic Medicine,12
+2026-11-29,Georgia,Urology,9
+2026-11-29,Georgia,Ophthalmology,6
+2026-11-29,Georgia,Pain Medicine,5
+2026-11-29,Georgia,Cardiology,4
+2026-11-29,Georgia,Neurology,4
+2026-11-29,Georgia,Obesity Medicine,4
+2026-11-29,Georgia,Emergency Medicine,3
+2026-11-29,Georgia,Endocrinology,3
+2026-11-29,Georgia,Neurosurgery,3
+2026-11-29,Georgia,Pathology,3
+2026-11-29,Georgia,Psychology and Counseling,3
+2026-11-29,Georgia,Other specialties,8
+2026-11-29,Hawaii,Family Medicine,17
+2026-11-29,Hawaii,Internal Medicine,17
+2026-11-29,Hawaii,Obstetrics and Gynecology,13
+2026-11-29,Hawaii,Dermatology,8
+2026-11-29,Hawaii,Psychiatry,7
+2026-11-29,Hawaii,Integrative and Functional Medicine,4
+2026-11-29,Hawaii,Plastic Surgery,3
+2026-11-29,Hawaii,Other specialties,8
+2026-11-29,Iowa,Family Medicine,39
+2026-11-29,Iowa,Psychiatry,12
+2026-11-29,Iowa,Dermatology,10
+2026-11-29,Iowa,Obstetrics and Gynecology,7
+2026-11-29,Iowa,Aesthetic Medicine,5
+2026-11-29,Iowa,Integrative and Functional Medicine,5
+2026-11-29,Iowa,Internal Medicine,5
+2026-11-29,Iowa,Psychology and Counseling,3
+2026-11-29,Iowa,Other specialties,7
+2026-11-29,Idaho,Family Medicine,67
+2026-11-29,Idaho,Obstetrics and Gynecology,10
+2026-11-29,Idaho,Dermatology,9
+2026-11-29,Idaho,Orthopedics,9
+2026-11-29,Idaho,Integrative and Functional Medicine,6
+2026-11-29,Idaho,Internal Medicine,6
+2026-11-29,Idaho,Psychiatry,6
+2026-11-29,Idaho,General Surgery,4
+2026-11-29,Idaho,Other specialties,10
+2026-11-29,Illinois,Family Medicine,150
+2026-11-29,Illinois,Internal Medicine,117
+2026-11-29,Illinois,Obstetrics and Gynecology,63
+2026-11-29,Illinois,Orthopedics,21
+2026-11-29,Illinois,Psychiatry,18
+2026-11-29,Illinois,Integrative and Functional Medicine,15
+2026-11-29,Illinois,Pediatrics,15
+2026-11-29,Illinois,Dermatology,12
+2026-11-29,Illinois,Plastic Surgery,12
+2026-11-29,Illinois,Aesthetic Medicine,7
+2026-11-29,Illinois,Urology,5
+2026-11-29,Illinois,Ophthalmology,4
+2026-11-29,Illinois,Preventive Medicine,3
+2026-11-29,Illinois,Psychology and Counseling,3
+2026-11-29,Illinois,Other specialties,13
+2026-11-29,Indiana,Family Medicine,112
+2026-11-29,Indiana,Dermatology,34
+2026-11-29,Indiana,Internal Medicine,30
+2026-11-29,Indiana,Obstetrics and Gynecology,21
+2026-11-29,Indiana,Psychiatry,18
+2026-11-29,Indiana,Integrative and Functional Medicine,13
+2026-11-29,Indiana,Obesity Medicine,6
+2026-11-29,Indiana,Pediatrics,6
+2026-11-29,Indiana,Psychology and Counseling,6
+2026-11-29,Indiana,Plastic Surgery,5
+2026-11-29,Indiana,Aesthetic Medicine,4
+2026-11-29,Indiana,Ophthalmology,3
+2026-11-29,Indiana,Urology,3
+2026-11-29,Indiana,Other specialties,5
+2026-11-29,Kansas,Family Medicine,117
+2026-11-29,Kansas,Orthopedics,20
+2026-11-29,Kansas,Internal Medicine,19
+2026-11-29,Kansas,Dermatology,15
+2026-11-29,Kansas,Psychiatry,13
+2026-11-29,Kansas,Pediatrics,11
+2026-11-29,Kansas,Aesthetic Medicine,6
+2026-11-29,Kansas,Integrative and Functional Medicine,6
+2026-11-29,Kansas,Obstetrics and Gynecology,6
+2026-11-29,Kansas,Ophthalmology,5
+2026-11-29,Kansas,Plastic Surgery,5
+2026-11-29,Kansas,Emergency Medicine,3
+2026-11-29,Kansas,Other specialties,10
+2026-11-29,Kentucky,Family Medicine,59
+2026-11-29,Kentucky,Internal Medicine,41
+2026-11-29,Kentucky,Obstetrics and Gynecology,13
+2026-11-29,Kentucky,Orthopedics,13
+2026-11-29,Kentucky,Psychiatry,9
+2026-11-29,Kentucky,Aesthetic Medicine,8
+2026-11-29,Kentucky,Pediatrics,6
+2026-11-29,Kentucky,Psychology and Counseling,6
+2026-11-29,Kentucky,Dermatology,4
+2026-11-29,Kentucky,Integrative and Functional Medicine,4
+2026-11-29,Kentucky,Other specialties,9
+2026-11-29,Louisiana,Family Medicine,84
+2026-11-29,Louisiana,Internal Medicine,36
+2026-11-29,Louisiana,Dermatology,17
+2026-11-29,Louisiana,Obstetrics and Gynecology,15
+2026-11-29,Louisiana,Psychiatry,11
+2026-11-29,Louisiana,Plastic Surgery,8
+2026-11-29,Louisiana,Aesthetic Medicine,5
+2026-11-29,Louisiana,Integrative and Functional Medicine,5
+2026-11-29,Louisiana,Ophthalmology,4
+2026-11-29,Louisiana,Orthopedics,3
+2026-11-29,Louisiana,Psychology and Counseling,3
+2026-11-29,Louisiana,Other specialties,9
+2026-11-29,Massachusetts,Internal Medicine,100
+2026-11-29,Massachusetts,Family Medicine,79
+2026-11-29,Massachusetts,Orthopedics,62
+2026-11-29,Massachusetts,Obstetrics and Gynecology,56
+2026-11-29,Massachusetts,Psychiatry,43
+2026-11-29,Massachusetts,Urology,14
+2026-11-29,Massachusetts,Dermatology,10
+2026-11-29,Massachusetts,Integrative and Functional Medicine,10
+2026-11-29,Massachusetts,Cardiology,6
+2026-11-29,Massachusetts,Aesthetic Medicine,5
+2026-11-29,Massachusetts,General Surgery,5
+2026-11-29,Massachusetts,Ophthalmology,4
+2026-11-29,Massachusetts,Plastic Surgery,4
+2026-11-29,Massachusetts,Psychology and Counseling,4
+2026-11-29,Massachusetts,"Ear, Nose and Throat (ENT)",3
+2026-11-29,Massachusetts,Other specialties,13
+2026-11-29,Maryland,Internal Medicine,122
+2026-11-29,Maryland,Family Medicine,79
+2026-11-29,Maryland,Obstetrics and Gynecology,30
+2026-11-29,Maryland,Dermatology,28
+2026-11-29,Maryland,Psychiatry,23
+2026-11-29,Maryland,Plastic Surgery,19
+2026-11-29,Maryland,Endocrinology,11
+2026-11-29,Maryland,Ophthalmology,9
+2026-11-29,Maryland,Urology,5
+2026-11-29,Maryland,Pediatrics,4
+2026-11-29,Maryland,Emergency Medicine,3
+2026-11-29,Maryland,Integrative and Functional Medicine,3
+2026-11-29,Maryland,Other specialties,10
+2026-11-29,Maine,Family Medicine,63
+2026-11-29,Maine,Internal Medicine,7
+2026-11-29,Maine,Obstetrics and Gynecology,4
+2026-11-29,Maine,Integrative and Functional Medicine,3
+2026-11-29,Maine,Other specialties,7
+2026-11-29,Michigan,Family Medicine,146
+2026-11-29,Michigan,Internal Medicine,51
+2026-11-29,Michigan,Orthopedics,51
+2026-11-29,Michigan,Dermatology,50
+2026-11-29,Michigan,Obstetrics and Gynecology,25
+2026-11-29,Michigan,Ophthalmology,15
+2026-11-29,Michigan,Psychiatry,15
+2026-11-29,Michigan,Integrative and Functional Medicine,12
+2026-11-29,Michigan,Pediatrics,9
+2026-11-29,Michigan,Cardiology,4
+2026-11-29,Michigan,Emergency Medicine,4
+2026-11-29,Michigan,Endocrinology,4
+2026-11-29,Michigan,Aesthetic Medicine,3
+2026-11-29,Michigan,Plastic Surgery,3
+2026-11-29,Michigan,Other specialties,12
+2026-11-29,Minnesota,Family Medicine,98
+2026-11-29,Minnesota,Dermatology,33
+2026-11-29,Minnesota,Obstetrics and Gynecology,27
+2026-11-29,Minnesota,Internal Medicine,20
+2026-11-29,Minnesota,Integrative and Functional Medicine,19
+2026-11-29,Minnesota,Plastic Surgery,8
+2026-11-29,Minnesota,Psychiatry,8
+2026-11-29,Minnesota,Endocrinology,5
+2026-11-29,Minnesota,Aesthetic Medicine,3
+2026-11-29,Minnesota,Cardiology,3
+2026-11-29,Minnesota,General Surgery,3
+2026-11-29,Minnesota,Pediatrics,3
+2026-11-29,Minnesota,Other specialties,10
+2026-11-29,Missouri,Family Medicine,155
+2026-11-29,Missouri,Internal Medicine,39
+2026-11-29,Missouri,Obstetrics and Gynecology,22
+2026-11-29,Missouri,Psychiatry,19
+2026-11-29,Missouri,Orthopedics,16
+2026-11-29,Missouri,Dermatology,13
+2026-11-29,Missouri,Integrative and Functional Medicine,12
+2026-11-29,Missouri,Psychology and Counseling,10
+2026-11-29,Missouri,Pediatrics,6
+2026-11-29,Missouri,Cardiology,5
+2026-11-29,Missouri,Endocrinology,4
+2026-11-29,Missouri,Obesity Medicine,3
+2026-11-29,Missouri,Other specialties,12
+2026-11-29,Mississippi,Family Medicine,27
+2026-11-29,Mississippi,Orthopedics,17
+2026-11-29,Mississippi,Internal Medicine,10
+2026-11-29,Mississippi,Obstetrics and Gynecology,4
+2026-11-29,Mississippi,Psychiatry,4
+2026-11-29,Mississippi,Integrative and Functional Medicine,3
+2026-11-29,Mississippi,Pediatrics,3
+2026-11-29,Mississippi,Other specialties,9
+2026-11-29,Montana,Family Medicine,38
+2026-11-29,Montana,Integrative and Functional Medicine,6
+2026-11-29,Montana,Psychology and Counseling,4
+2026-11-29,Montana,Internal Medicine,3
+2026-11-29,Montana,Obstetrics and Gynecology,3
+2026-11-29,Montana,Other specialties,10
+2026-11-29,North Carolina,Family Medicine,223
+2026-11-29,North Carolina,Internal Medicine,112
+2026-11-29,North Carolina,Obstetrics and Gynecology,45
+2026-11-29,North Carolina,Psychiatry,27
+2026-11-29,North Carolina,Pediatrics,24
+2026-11-29,North Carolina,Integrative and Functional Medicine,23
+2026-11-29,North Carolina,Ophthalmology,22
+2026-11-29,North Carolina,Dermatology,17
+2026-11-29,North Carolina,Plastic Surgery,15
+2026-11-29,North Carolina,Orthopedics,13
+2026-11-29,North Carolina,Obesity Medicine,7
+2026-11-29,North Carolina,Aesthetic Medicine,6
+2026-11-29,North Carolina,Emergency Medicine,5
+2026-11-29,North Carolina,Physical Medicine and Rehabilitation,4
+2026-11-29,North Carolina,Psychology and Counseling,3
+2026-11-29,North Carolina,Urology,3
+2026-11-29,North Carolina,Other specialties,13
+2026-11-29,North Dakota,Family Medicine,11
+2026-11-29,North Dakota,Obstetrics and Gynecology,5
+2026-11-29,North Dakota,Other specialties,4
+2026-11-29,Nebraska,Family Medicine,58
+2026-11-29,Nebraska,Integrative and Functional Medicine,8
+2026-11-29,Nebraska,Internal Medicine,6
+2026-11-29,Nebraska,Obstetrics and Gynecology,6
+2026-11-29,Nebraska,Ophthalmology,4
+2026-11-29,Nebraska,Aesthetic Medicine,3
+2026-11-29,Nebraska,Dermatology,3
+2026-11-29,Nebraska,Other specialties,7
+2026-11-29,New Hampshire,Family Medicine,26
+2026-11-29,New Hampshire,Internal Medicine,20
+2026-11-29,New Hampshire,Ophthalmology,6
+2026-11-29,New Hampshire,Integrative and Functional Medicine,4
+2026-11-29,New Hampshire,Psychiatry,4
+2026-11-29,New Hampshire,Dermatology,3
+2026-11-29,New Hampshire,Pediatrics,3
+2026-11-29,New Hampshire,Other specialties,7
+2026-11-29,New Jersey,Family Medicine,86
+2026-11-29,New Jersey,Internal Medicine,78
+2026-11-29,New Jersey,Obstetrics and Gynecology,55
+2026-11-29,New Jersey,Emergency Medicine,32
+2026-11-29,New Jersey,Psychiatry,26
+2026-11-29,New Jersey,Integrative and Functional Medicine,13
+2026-11-29,New Jersey,Plastic Surgery,10
+2026-11-29,New Jersey,Aesthetic Medicine,9
+2026-11-29,New Jersey,Dermatology,8
+2026-11-29,New Jersey,Pediatrics,8
+2026-11-29,New Jersey,Cardiology,6
+2026-11-29,New Jersey,Pain Medicine,6
+2026-11-29,New Jersey,Ophthalmology,5
+2026-11-29,New Jersey,Sports Medicine,4
+2026-11-29,New Jersey,Obesity Medicine,3
+2026-11-29,New Jersey,Other specialties,14
+2026-11-29,New Mexico,Family Medicine,53
+2026-11-29,New Mexico,Dermatology,13
+2026-11-29,New Mexico,Internal Medicine,9
+2026-11-29,New Mexico,Gastroenterology,7
+2026-11-29,New Mexico,Integrative and Functional Medicine,4
+2026-11-29,New Mexico,Psychiatry,4
+2026-11-29,New Mexico,Aesthetic Medicine,3
+2026-11-29,New Mexico,Pediatrics,3
+2026-11-29,New Mexico,Other specialties,14
+2026-11-29,Nevada,Family Medicine,83
+2026-11-29,Nevada,Internal Medicine,54
+2026-11-29,Nevada,Dermatology,30
+2026-11-29,Nevada,Obstetrics and Gynecology,17
+2026-11-29,Nevada,Psychiatry,14
+2026-11-29,Nevada,Pediatrics,10
+2026-11-29,Nevada,Plastic Surgery,5
+2026-11-29,Nevada,Integrative and Functional Medicine,4
+2026-11-29,Nevada,Cardiology,3
+2026-11-29,Nevada,General Surgery,3
+2026-11-29,Nevada,Orthopedics,3
+2026-11-29,Nevada,Physical Medicine and Rehabilitation,3
+2026-11-29,Nevada,Other specialties,8
+2026-11-29,New York,Obstetrics and Gynecology,206
+2026-11-29,New York,Internal Medicine,203
+2026-11-29,New York,Family Medicine,200
+2026-11-29,New York,Plastic Surgery,55
+2026-11-29,New York,Orthopedics,51
+2026-11-29,New York,Psychiatry,46
+2026-11-29,New York,Dermatology,41
+2026-11-29,New York,Pediatrics,28
+2026-11-29,New York,Integrative and Functional Medicine,20
+2026-11-29,New York,Psychology and Counseling,13
+2026-11-29,New York,Cardiology,12
+2026-11-29,New York,Urology,12
+2026-11-29,New York,Aesthetic Medicine,11
+2026-11-29,New York,Emergency Medicine,9
+2026-11-29,New York,Ophthalmology,9
+2026-11-29,New York,Pain Medicine,9
+2026-11-29,New York,"Ear, Nose and Throat (ENT)",6
+2026-11-29,New York,Gastroenterology,6
+2026-11-29,New York,General Surgery,6
+2026-11-29,New York,Endocrinology,5
+2026-11-29,New York,Obesity Medicine,5
+2026-11-29,New York,Preventive Medicine,4
+2026-11-29,New York,Other specialties,16
+2026-11-29,Ohio,Family Medicine,157
+2026-11-29,Ohio,Internal Medicine,68
+2026-11-29,Ohio,Dermatology,51
+2026-11-29,Ohio,Obstetrics and Gynecology,27
+2026-11-29,Ohio,Psychiatry,21
+2026-11-29,Ohio,Aesthetic Medicine,16
+2026-11-29,Ohio,Plastic Surgery,12
+2026-11-29,Ohio,Integrative and Functional Medicine,10
+2026-11-29,Ohio,Orthopedics,10
+2026-11-29,Ohio,Endocrinology,4
+2026-11-29,Ohio,Urology,3
+2026-11-29,Ohio,Other specialties,19
+2026-11-29,Oklahoma,Family Medicine,128
+2026-11-29,Oklahoma,Internal Medicine,26
+2026-11-29,Oklahoma,Psychiatry,18
+2026-11-29,Oklahoma,Dermatology,15
+2026-11-29,Oklahoma,"Ear, Nose and Throat (ENT)",10
+2026-11-29,Oklahoma,Integrative and Functional Medicine,7
+2026-11-29,Oklahoma,Obstetrics and Gynecology,7
+2026-11-29,Oklahoma,Orthopedics,7
+2026-11-29,Oklahoma,Anesthesiology,4
+2026-11-29,Oklahoma,Pediatrics,4
+2026-11-29,Oklahoma,Plastic Surgery,4
+2026-11-29,Oklahoma,Aesthetic Medicine,3
+2026-11-29,Oklahoma,Other specialties,11
+2026-11-29,Oregon,Family Medicine,89
+2026-11-29,Oregon,Internal Medicine,36
+2026-11-29,Oregon,Psychiatry,25
+2026-11-29,Oregon,Orthopedics,18
+2026-11-29,Oregon,Integrative and Functional Medicine,15
+2026-11-29,Oregon,Dermatology,13
+2026-11-29,Oregon,Obstetrics and Gynecology,12
+2026-11-29,Oregon,Endocrinology,8
+2026-11-29,Oregon,Ophthalmology,8
+2026-11-29,Oregon,Plastic Surgery,6
+2026-11-29,Oregon,Pediatrics,5
+2026-11-29,Oregon,Other specialties,9
+2026-11-29,Pennsylvania,Family Medicine,160
+2026-11-29,Pennsylvania,Internal Medicine,82
+2026-11-29,Pennsylvania,Obstetrics and Gynecology,42
+2026-11-29,Pennsylvania,Psychiatry,33
+2026-11-29,Pennsylvania,Dermatology,29
+2026-11-29,Pennsylvania,Psychology and Counseling,19
+2026-11-29,Pennsylvania,Plastic Surgery,13
+2026-11-29,Pennsylvania,Integrative and Functional Medicine,10
+2026-11-29,Pennsylvania,Orthopedics,9
+2026-11-29,Pennsylvania,Endocrinology,7
+2026-11-29,Pennsylvania,Pediatrics,7
+2026-11-29,Pennsylvania,Emergency Medicine,5
+2026-11-29,Pennsylvania,Ophthalmology,5
+2026-11-29,Pennsylvania,Geriatric Medicine,4
+2026-11-29,Pennsylvania,Physical Medicine and Rehabilitation,3
+2026-11-29,Pennsylvania,Other specialties,8
+2026-11-29,Puerto Rico,Family Medicine,6
+2026-11-29,Puerto Rico,Internal Medicine,4
+2026-11-29,Puerto Rico,Pediatrics,3
+2026-11-29,Puerto Rico,Other specialties,9
+2026-11-29,Rhode Island,Family Medicine,52
+2026-11-29,Rhode Island,Internal Medicine,17
+2026-11-29,Rhode Island,Psychiatry,8
+2026-11-29,Rhode Island,Urology,3
+2026-11-29,Rhode Island,Other specialties,4
+2026-11-29,South Carolina,Family Medicine,115
+2026-11-29,South Carolina,Internal Medicine,42
+2026-11-29,South Carolina,Dermatology,23
+2026-11-29,South Carolina,Psychiatry,17
+2026-11-29,South Carolina,Integrative and Functional Medicine,14
+2026-11-29,South Carolina,Obstetrics and Gynecology,10
+2026-11-29,South Carolina,Ophthalmology,5
+2026-11-29,South Carolina,Pediatrics,5
+2026-11-29,South Carolina,Aesthetic Medicine,3
+2026-11-29,South Carolina,Orthopedics,3
+2026-11-29,South Carolina,Plastic Surgery,3
+2026-11-29,South Carolina,Other specialties,12
+2026-11-29,South Dakota,Family Medicine,14
+2026-11-29,South Dakota,Integrative and Functional Medicine,6
+2026-11-29,South Dakota,Obstetrics and Gynecology,3
+2026-11-29,South Dakota,Other specialties,6
+2026-11-29,Tennessee,Family Medicine,174
+2026-11-29,Tennessee,Internal Medicine,62
+2026-11-29,Tennessee,Dermatology,42
+2026-11-29,Tennessee,Obstetrics and Gynecology,42
+2026-11-29,Tennessee,Psychiatry,27
+2026-11-29,Tennessee,Ophthalmology,18
+2026-11-29,Tennessee,Pediatrics,13
+2026-11-29,Tennessee,Orthopedics,12
+2026-11-29,Tennessee,Plastic Surgery,11
+2026-11-29,Tennessee,Integrative and Functional Medicine,10
+2026-11-29,Tennessee,Psychology and Counseling,10
+2026-11-29,Tennessee,Endocrinology,6
+2026-11-29,Tennessee,General Surgery,6
+2026-11-29,Tennessee,Aesthetic Medicine,5
+2026-11-29,Tennessee,Preventive Medicine,5
+2026-11-29,Tennessee,Cardiology,3
+2026-11-29,Tennessee,"Ear, Nose and Throat (ENT)",3
+2026-11-29,Tennessee,Other specialties,7
+2026-11-29,Texas,Family Medicine,677
+2026-11-29,Texas,Internal Medicine,329
+2026-11-29,Texas,Psychiatry,170
+2026-11-29,Texas,Obstetrics and Gynecology,125
+2026-11-29,Texas,Dermatology,94
+2026-11-29,Texas,Pediatrics,80
+2026-11-29,Texas,Orthopedics,42
+2026-11-29,Texas,Integrative and Functional Medicine,40
+2026-11-29,Texas,Plastic Surgery,39
+2026-11-29,Texas,Aesthetic Medicine,37
+2026-11-29,Texas,Urology,35
+2026-11-29,Texas,Endocrinology,27
+2026-11-29,Texas,Ophthalmology,23
+2026-11-29,Texas,Obesity Medicine,18
+2026-11-29,Texas,Emergency Medicine,15
+2026-11-29,Texas,Preventive Medicine,15
+2026-11-29,Texas,Psychology and Counseling,10
+2026-11-29,Texas,Cardiology,7
+2026-11-29,Texas,General Surgery,7
+2026-11-29,Texas,Pain Medicine,6
+2026-11-29,Texas,Podiatry,6
+2026-11-29,Texas,Gastroenterology,5
+2026-11-29,Texas,Neurology,5
+2026-11-29,Texas,Physical Medicine and Rehabilitation,4
+2026-11-29,Texas,Allergy and Immunology,3
+2026-11-29,Texas,Anesthesiology,3
+2026-11-29,Texas,Radiology,3
+2026-11-29,Texas,Other specialties,10
+2026-11-29,Utah,Family Medicine,84
+2026-11-29,Utah,Psychiatry,23
+2026-11-29,Utah,Dermatology,13
+2026-11-29,Utah,Internal Medicine,13
+2026-11-29,Utah,Urology,13
+2026-11-29,Utah,Psychology and Counseling,12
+2026-11-29,Utah,Obstetrics and Gynecology,10
+2026-11-29,Utah,Ophthalmology,8
+2026-11-29,Utah,Integrative and Functional Medicine,7
+2026-11-29,Utah,Orthopedics,6
+2026-11-29,Utah,Plastic Surgery,5
+2026-11-29,Utah,Aesthetic Medicine,3
+2026-11-29,Utah,Podiatry,3
+2026-11-29,Utah,Other specialties,12
+2026-11-29,Virginia,Family Medicine,223
+2026-11-29,Virginia,Internal Medicine,120
+2026-11-29,Virginia,Dermatology,49
+2026-11-29,Virginia,Obstetrics and Gynecology,45
+2026-11-29,Virginia,Psychiatry,39
+2026-11-29,Virginia,Orthopedics,30
+2026-11-29,Virginia,Integrative and Functional Medicine,26
+2026-11-29,Virginia,Plastic Surgery,17
+2026-11-29,Virginia,Pediatrics,12
+2026-11-29,Virginia,Psychology and Counseling,10
+2026-11-29,Virginia,Obesity Medicine,7
+2026-11-29,Virginia,Physical Medicine and Rehabilitation,6
+2026-11-29,Virginia,Endocrinology,4
+2026-11-29,Virginia,Pain Medicine,4
+2026-11-29,Virginia,Aesthetic Medicine,3
+2026-11-29,Virginia,Cardiology,3
+2026-11-29,Virginia,Neurosurgery,3
+2026-11-29,Virginia,Rheumatology,3
+2026-11-29,Virginia,Other specialties,11
+2026-11-29,Virgin Islands,Other specialties,1
+2026-11-29,Vermont,Family Medicine,24
+2026-11-29,Vermont,Integrative and Functional Medicine,11
+2026-11-29,Vermont,Obstetrics and Gynecology,5
+2026-11-29,Vermont,Psychiatry,5
+2026-11-29,Vermont,Internal Medicine,4
+2026-11-29,Vermont,Other specialties,4
+2026-11-29,Washington,Family Medicine,190
+2026-11-29,Washington,Integrative and Functional Medicine,71
+2026-11-29,Washington,Orthopedics,64
+2026-11-29,Washington,Internal Medicine,60
+2026-11-29,Washington,Dermatology,34
+2026-11-29,Washington,Obstetrics and Gynecology,26
+2026-11-29,Washington,Psychiatry,25
+2026-11-29,Washington,Psychology and Counseling,18
+2026-11-29,Washington,Pediatrics,16
+2026-11-29,Washington,Plastic Surgery,14
+2026-11-29,Washington,Aesthetic Medicine,9
+2026-11-29,Washington,Sports Medicine,8
+2026-11-29,Washington,Ophthalmology,4
+2026-11-29,Washington,Physical Medicine and Rehabilitation,3
+2026-11-29,Washington,Preventive Medicine,3
+2026-11-29,Washington,Urology,3
+2026-11-29,Washington,Other specialties,9
+2026-11-29,Wisconsin,Family Medicine,112
+2026-11-29,Wisconsin,Integrative and Functional Medicine,18
+2026-11-29,Wisconsin,Orthopedics,18
+2026-11-29,Wisconsin,Plastic Surgery,14
+2026-11-29,Wisconsin,Obstetrics and Gynecology,12
+2026-11-29,Wisconsin,Psychiatry,11
+2026-11-29,Wisconsin,Dermatology,7
+2026-11-29,Wisconsin,Internal Medicine,7
+2026-11-29,Wisconsin,Aesthetic Medicine,5
+2026-11-29,Wisconsin,Ophthalmology,5
+2026-11-29,Wisconsin,Psychology and Counseling,4
+2026-11-29,Wisconsin,Pediatrics,3
+2026-11-29,Wisconsin,Other specialties,7
+2026-11-29,West Virginia,Family Medicine,16
+2026-11-29,West Virginia,Internal Medicine,4
+2026-11-29,West Virginia,Other specialties,8
+2026-11-29,Wyoming,Family Medicine,27
+2026-11-29,Wyoming,Aesthetic Medicine,3
+2026-11-29,Wyoming,Internal Medicine,3
+2026-11-29,Wyoming,Obstetrics and Gynecology,3
+2026-11-29,Wyoming,Other specialties,10

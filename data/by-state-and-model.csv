@@ -1,0 +1,107 @@
+as_of,state_code,state_name,practice_model,clinicians
+2026-11-29,CA,California,direct_primary_care,177
+2026-11-29,CA,California,concierge_and_cash_pay,2012
+2026-11-29,FL,Florida,direct_primary_care,340
+2026-11-29,FL,Florida,concierge_and_cash_pay,1646
+2026-11-29,TX,Texas,direct_primary_care,342
+2026-11-29,TX,Texas,concierge_and_cash_pay,1493
+2026-11-29,NY,New York,direct_primary_care,62
+2026-11-29,NY,New York,concierge_and_cash_pay,911
+2026-11-29,AZ,Arizona,direct_primary_care,102
+2026-11-29,AZ,Arizona,concierge_and_cash_pay,553
+2026-11-29,VA,Virginia,direct_primary_care,119
+2026-11-29,VA,Virginia,concierge_and_cash_pay,496
+2026-11-29,GA,Georgia,direct_primary_care,128
+2026-11-29,GA,Georgia,concierge_and_cash_pay,482
+2026-11-29,NC,North Carolina,direct_primary_care,221
+2026-11-29,NC,North Carolina,concierge_and_cash_pay,341
+2026-11-29,CO,Colorado,direct_primary_care,164
+2026-11-29,CO,Colorado,concierge_and_cash_pay,397
+2026-11-29,WA,Washington,direct_primary_care,142
+2026-11-29,WA,Washington,concierge_and_cash_pay,415
+2026-11-29,IL,Illinois,direct_primary_care,81
+2026-11-29,IL,Illinois,concierge_and_cash_pay,377
+2026-11-29,TN,Tennessee,direct_primary_care,106
+2026-11-29,TN,Tennessee,concierge_and_cash_pay,350
+2026-11-29,PA,Pennsylvania,direct_primary_care,94
+2026-11-29,PA,Pennsylvania,concierge_and_cash_pay,342
+2026-11-29,MA,Massachusetts,direct_primary_care,52
+2026-11-29,MA,Massachusetts,concierge_and_cash_pay,366
+2026-11-29,MI,Michigan,direct_primary_care,115
+2026-11-29,MI,Michigan,concierge_and_cash_pay,289
+2026-11-29,OH,Ohio,direct_primary_care,104
+2026-11-29,OH,Ohio,concierge_and_cash_pay,294
+2026-11-29,NJ,New Jersey,direct_primary_care,58
+2026-11-29,NJ,New Jersey,concierge_and_cash_pay,305
+2026-11-29,MD,Maryland,direct_primary_care,38
+2026-11-29,MD,Maryland,concierge_and_cash_pay,308
+2026-11-29,MO,Missouri,direct_primary_care,111
+2026-11-29,MO,Missouri,concierge_and_cash_pay,205
+2026-11-29,IN,Indiana,direct_primary_care,93
+2026-11-29,IN,Indiana,concierge_and_cash_pay,173
+2026-11-29,SC,South Carolina,direct_primary_care,70
+2026-11-29,SC,South Carolina,concierge_and_cash_pay,182
+2026-11-29,OK,Oklahoma,direct_primary_care,85
+2026-11-29,OK,Oklahoma,concierge_and_cash_pay,159
+2026-11-29,OR,Oregon,direct_primary_care,80
+2026-11-29,OR,Oregon,concierge_and_cash_pay,164
+2026-11-29,MN,Minnesota,direct_primary_care,45
+2026-11-29,MN,Minnesota,concierge_and_cash_pay,195
+2026-11-29,NV,Nevada,direct_primary_care,31
+2026-11-29,NV,Nevada,concierge_and_cash_pay,206
+2026-11-29,KS,Kansas,direct_primary_care,115
+2026-11-29,KS,Kansas,concierge_and_cash_pay,121
+2026-11-29,AL,Alabama,direct_primary_care,54
+2026-11-29,AL,Alabama,concierge_and_cash_pay,181
+2026-11-29,WI,Wisconsin,direct_primary_care,98
+2026-11-29,WI,Wisconsin,concierge_and_cash_pay,125
+2026-11-29,UT,Utah,direct_primary_care,54
+2026-11-29,UT,Utah,concierge_and_cash_pay,158
+2026-11-29,LA,Louisiana,direct_primary_care,34
+2026-11-29,LA,Louisiana,concierge_and_cash_pay,166
+2026-11-29,CT,Connecticut,direct_primary_care,16
+2026-11-29,CT,Connecticut,concierge_and_cash_pay,156
+2026-11-29,KY,Kentucky,direct_primary_care,50
+2026-11-29,KY,Kentucky,concierge_and_cash_pay,122
+2026-11-29,ID,Idaho,direct_primary_care,55
+2026-11-29,ID,Idaho,concierge_and_cash_pay,72
+2026-11-29,DC,District of Columbia,direct_primary_care,5
+2026-11-29,DC,District of Columbia,concierge_and_cash_pay,111
+2026-11-29,NM,New Mexico,direct_primary_care,28
+2026-11-29,NM,New Mexico,concierge_and_cash_pay,82
+2026-11-29,AR,Arkansas,direct_primary_care,36
+2026-11-29,AR,Arkansas,concierge_and_cash_pay,62
+2026-11-29,NE,Nebraska,direct_primary_care,44
+2026-11-29,NE,Nebraska,concierge_and_cash_pay,51
+2026-11-29,IA,Iowa,direct_primary_care,15
+2026-11-29,IA,Iowa,concierge_and_cash_pay,78
+2026-11-29,ME,Maine,direct_primary_care,60
+2026-11-29,ME,Maine,concierge_and_cash_pay,24
+2026-11-29,RI,Rhode Island,direct_primary_care,16
+2026-11-29,RI,Rhode Island,concierge_and_cash_pay,68
+2026-11-29,HI,Hawaii,direct_primary_care,13
+2026-11-29,HI,Hawaii,concierge_and_cash_pay,64
+2026-11-29,MS,Mississippi,direct_primary_care,16
+2026-11-29,MS,Mississippi,concierge_and_cash_pay,61
+2026-11-29,DE,Delaware,direct_primary_care,14
+2026-11-29,DE,Delaware,concierge_and_cash_pay,61
+2026-11-29,NH,New Hampshire,direct_primary_care,32
+2026-11-29,NH,New Hampshire,concierge_and_cash_pay,41
+2026-11-29,MT,Montana,direct_primary_care,38
+2026-11-29,MT,Montana,concierge_and_cash_pay,26
+2026-11-29,VT,Vermont,direct_primary_care,18
+2026-11-29,VT,Vermont,concierge_and_cash_pay,35
+2026-11-29,WY,Wyoming,direct_primary_care,21
+2026-11-29,WY,Wyoming,concierge_and_cash_pay,25
+2026-11-29,AK,Alaska,direct_primary_care,2
+2026-11-29,AK,Alaska,concierge_and_cash_pay,30
+2026-11-29,SD,South Dakota,direct_primary_care,9
+2026-11-29,SD,South Dakota,concierge_and_cash_pay,20
+2026-11-29,WV,West Virginia,direct_primary_care,10
+2026-11-29,WV,West Virginia,concierge_and_cash_pay,18
+2026-11-29,PR,Puerto Rico,direct_primary_care,2
+2026-11-29,PR,Puerto Rico,concierge_and_cash_pay,20
+2026-11-29,ND,North Dakota,direct_primary_care,6
+2026-11-29,ND,North Dakota,concierge_and_cash_pay,14
+2026-11-29,VI,Virgin Islands,direct_primary_care,0
+2026-11-29,VI,Virgin Islands,concierge_and_cash_pay,1
